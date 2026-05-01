@@ -1,0 +1,50 @@
+.custom_header_search {
+    display: flex;
+    flex-flow: row-reverse;
+    justify-content: start;
+    align-items: center;
+    gap:10px;
+}
+.custom_moblie_search .header__search{
+    display:none;
+}
+button.needsclick.klaviyo-close-form.go2324193863.kl-private-reset-css-Xuajs1 {
+    width: 24px !important;
+    height: 24px !important;
+    background: #000;
+}
+svg.needsclick.kl-private-reset-css-Xuajs1 {
+    width: 24px !important;
+    height: 24px !important;
+}
+svg.needsclick.kl-private-reset-css-Xuajs1 path{
+    stroke: #fff;
+}
+.go3176171171 span{
+    font-family: 'roc-grotesk' !important;
+}
+@media screen and (min-width: 990px) {
+    .custom_header_search {
+        display:none;
+    }
+    .custom_moblie_search .header__search{
+        display:block;
+    }
+}
+
+form#locksmith-passcode-form label {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.pro-only-atc-message {
+    display: none;
+}
+
+.shop-close-content {
+    background: #000;
+    color: #fff;
+    padding: 8px;
+    border-radius: 10px;
+    margin: 0;
+}

@@ -1,0 +1,228 @@
+{% comment %}
+  Renders product buy-buttons.
+  Accepts:
+  - product: {Object} product object.
+  - block: {Object} passing the block information.
+  - product_form_id: {String} product form id.
+  - section_id: {String} id of section to which this snippet belongs.
+  - show_pickup_availability: {Boolean} for the pickup availability. If true the pickup availability is rendered, false - not rendered (optional).
+
+  Usage:
+  {% render 'buy-buttons', block: block, product: product, product_form_id: product_form_id, section_id: section.id, show_pickup_availability: true %}
+{% endcomment %}
+
+{% comment %} MARCA | Hide buy buttons if not logged in or not B2B {% endcomment %}
+{% if customer and customer.tags contains 'B2B' %}
+  {% assign disable_buy_buttons = false %}
+{% else %}
+  {% assign disable_buy_buttons = true %}
+{% endif %}
+
+{% assign is_pro = false %}
+{% if customer and customer.tags contains 'B2B' %}
+  {% assign is_pro = true %}
+{% endif %}
+
+<div {{ block.shopify_attributes }}>
+  {%- if product != blank -%}
+    {%- liquid
+      assign gift_card_recipient_feature_active = false
+      if block.settings.show_gift_card_recipient and product.gift_card?
+        assign gift_card_recipient_feature_active = true
+      endif
+
+      assign show_dynamic_checkout = false
+      if block.settings.show_dynamic_checkout and gift_card_recipient_feature_active == false
+        assign show_dynamic_checkout = true
+      endif
+
+    assign productTagCheck = false
+    if product.tags contains 'preorder'
+      assign productTagCheck = true
+    endif
+    assign variantTitle = product.selected_or_first_available_variant.title
+    -%}
+
+    <product-form
+      class="product-form"
+      data-hide-errors="{{ gift_card_recipient_feature_active }}"
+      data-section-id="{{ section.id }}"
+    >
+      <div class="product-form__error-message-wrapper" role="alert" hidden>
+        <span class="svg-wrapper">
+          {{- 'icon-error.svg' | inline_asset_content -}}
+        </span>
+        <span class="product-form__error-message"></span>
+      </div>
+
+      {%- form 'product',
+        product,
+        id: product_form_id,
+        class: 'form',
+        novalidate: 'novalidate',
+        data-type: 'add-to-cart-form'
+      -%}
+        {% unless is_pro %}
+          {% comment %} Message for non-B2B users {% endcomment %}
+          
+            <div class="card_extra_information pdp_nots h5">
+              {% comment %} <span>Please 
+                <a href="/account/login" style="text-decoration: underline; color: #000;">login</a> to see salon price or <a href="https://keratinrevolutionpro.com/pages/open-a-pro-account" style="text-decoration: underline; color: #000;">signup.</a>
+              </span> {% endcomment %}
+              <div class="pdp_nots_grid">
+                <p>
+                <span> 
+                <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 12 12" fill="none">
+                      <g clip-path="url(#clip0_72_149)">
+                      <path d="M5 5.5V4L7.5 6L5 8V6.5H0.5V5.5H5ZM1.2289 7.5H2.29076C2.88415 8.9659 4.32131 10 6 10C8.20915 10 10 8.20915 10 6C10 3.79086 8.20915 2 6 2C4.32131 2 2.88415 3.03409 2.29076 4.5H1.2289C1.86603 2.47145 3.76118 1 6 1C8.7614 1 11 3.23858 11 6C11 8.7614 8.7614 11 6 11C3.76118 11 1.86603 9.52855 1.2289 7.5Z" fill="black"/>
+                      </g>
+                      <defs>
+                      <clipPath id="clip0_72_149">
+                      <rect width="12" height="12" fill="white"/>
+                      </clipPath>
+                      </defs>
+                  </svg>
+                </span> {{block.settings.note_content}}
+                </p>
+                <div class="login_sign_btn_grid">
+                  <a href="{{ block.settings.login_url }}">{{block.settings.login_text}}</a>
+                  <a href="{{block.settings.signup_url}}"> {{block.settings.sign_up_text}}</a>
+                </div>
+              </div>
+            </div>
+        {% endunless %}
+        <input
+          type="hidden"
+          name="id"
+          value="{{ product.selected_or_first_available_variant.id }}"
+          {% if product.selected_or_first_available_variant.available == false
+            or quantity_rule_soldout
+            or product.selected_or_first_available_variant == null
+          %}
+            disabled
+          {% endif %}
+          class="product-variant-id"
+        >
+
+        {%- if gift_card_recipient_feature_active -%}
+          {%- render 'gift-card-recipient-form', product: product, form: form, section: section -%}
+        {%- endif -%}
+
+        <div class="product-form__buttons">
+          {%- liquid
+            assign check_against_inventory = true
+            if product.selected_or_first_available_variant.inventory_management != 'shopify' or product.selected_or_first_available_variant.inventory_policy == 'continue'
+              assign check_against_inventory = false
+            endif
+            if product.selected_or_first_available_variant.quantity_rule.min > product.selected_or_first_available_variant.inventory_quantity and check_against_inventory
+              assign quantity_rule_soldout = true
+            endif
+          -%}
+          <button
+            id="ProductSubmitButton-{{ section_id }}"
+            type="submit"
+            name="add"
+            class="product-form__submit button button--full-width {% if show_dynamic_checkout %}button--secondary{% else %}button--primary{% endif %}"
+            {% if product.selected_or_first_available_variant.available == false
+              or quantity_rule_soldout
+              or product.selected_or_first_available_variant == null
+              or disable_buy_buttons
+            %}
+            {% endif %}
+            {% comment %} MARCA | Disable button if not logged in or not B2B {% endcomment %}
+          {% comment %} {% if customer == null or customer.tags contains 'B2B' == false %}
+              disabled
+            {% endif %} {% endcomment %}
+          >
+            <span>
+              {% comment %}
+                {% if productTagCheck and variantTitle == '30ml'%}
+                  Pre-Order
+                {% else %}
+                {%- endif -%}
+              {% endcomment %}
+                {%- if product.selected_or_first_available_variant == null -%}
+                  {{ 'products.product.unavailable' | t }}
+                {%- elsif product.selected_or_first_available_variant.available == false or quantity_rule_soldout -%}
+                  {{ 'products.product.sold_out' | t }}
+                {%- else -%}
+                  {{ 'products.product.add_to_cart' | t }}
+                {%- endif -%}
+            </span>
+            {%- render 'loading-spinner' -%}
+          </button>
+          {%- if show_dynamic_checkout -%}
+            {{ form | payment_button }}
+          {%- endif -%}
+          {% comment %}
+            <span class="preorder-message" {% if productTagCheck and variantTitle != '30ml'%}hidden{% endif %}>PRE ORDER - ORDER NOW AND GET YOUR ORDER BY 16th DEC, 25</span>
+          {% endcomment %}
+        </div>
+
+        
+      {%- endform -%}
+    </product-form>
+  {%- else -%}
+    <div class="product-form">
+      <div class="product-form__buttons form">
+        <button
+          type="submit"
+          name="add"
+          class="product-form__submit button button--full-width button--primary"
+          {% if product.selected_or_first_available_variant.available == false %}
+            disabled
+          {% endif %}
+            
+        >
+          {{ 'products.product.sold_out' | t }}
+        </button>
+      </div>
+    </div>
+  {%- endif -%}
+
+  {%- if show_pickup_availability -%}
+    {{ 'component-pickup-availability.css' | asset_url | stylesheet_tag }}
+
+    {%- assign pick_up_availabilities = product.selected_or_first_available_variant.store_availabilities
+      | where: 'pick_up_enabled', true
+    -%}
+
+    <pickup-availability
+      class="product__pickup-availabilities quick-add-hidden"
+      {% if product.selected_or_first_available_variant.available and pick_up_availabilities.size > 0 %}
+        available
+      {% endif %}
+      data-root-url="{{ routes.root_url }}"
+      data-variant-id="{{ product.selected_or_first_available_variant.id }}"
+      data-has-only-default-variant="{{ product.has_only_default_variant }}"
+      data-product-page-color-scheme="gradient color-{{ section.settings.color_scheme }}"
+    >
+      <template>
+        <pickup-availability-preview class="pickup-availability-preview">
+          <span class="svg-wrapper">
+            {{- 'icon-unavailable.svg' | inline_asset_content -}}
+          </span>
+          <div class="pickup-availability-info">
+            <p class="caption-large">{{ 'products.product.pickup_availability.unavailable' | t }}</p>
+            <button class="pickup-availability-button link link--text underlined-link">
+              {{ 'products.product.pickup_availability.refresh' | t }}
+            </button>
+          </div>
+        </pickup-availability-preview>
+      </template>
+    </pickup-availability>
+
+    <script src="{{ 'pickup-availability.js' | asset_url }}" defer="defer"></script>
+  {%- endif -%}
+</div>
+{% if disable_buy_buttons %}
+  <p class="pro-only-atc-message">Add to cart only available for Pro customers</p>
+{% endif %}
+
+<style>
+ 
+  .pro-only-atc-message {
+    justify-content: center; 
+    text-align: left
+  }
+</style>

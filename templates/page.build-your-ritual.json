@@ -1,0 +1,87 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "featured_collection_bundle_dUTMkX": {
+      "type": "featured-collection-bundle",
+      "blocks": {
+        "collection_CNLfD7": {
+          "type": "collection",
+          "settings": {
+            "heading": "Shampoo/Conditioner",
+            "collection": "",
+            "product_limit": 8,
+            "min_products": 1,
+            "max_products": 1,
+            "auto_next": false
+          }
+        },
+        "collection_6pxWnd": {
+          "type": "collection",
+          "settings": {
+            "heading": "Finishing",
+            "collection": "",
+            "product_limit": 8,
+            "min_products": 1,
+            "max_products": 1,
+            "auto_next": false
+          }
+        },
+        "collection_jWKcUn": {
+          "type": "collection",
+          "settings": {
+            "heading": "Mask",
+            "collection": "",
+            "product_limit": 8,
+            "min_products": 1,
+            "max_products": 1,
+            "auto_next": false
+          }
+        },
+        "collection_ydkHPL": {
+          "type": "collection",
+          "settings": {
+            "heading": "Category",
+            "collection": "",
+            "product_limit": 8,
+            "min_products": 1,
+            "max_products": 1,
+            "auto_next": false
+          }
+        }
+      },
+      "block_order": [
+        "collection_CNLfD7",
+        "collection_6pxWnd",
+        "collection_jWKcUn",
+        "collection_ydkHPL"
+      ],
+      "name": "Bundle Builder",
+      "settings": {
+        "heading": "Build Your Ritual",
+        "description": "",
+        "disable_top_spacing": false,
+        "disable_bottom_spacing": false
+      }
+    }
+  },
+  "order": [
+    "main",
+    "featured_collection_bundle_dUTMkX"
+  ]
+}

@@ -1,0 +1,216 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": false,
+        "color_scheme": "scheme-1"
+      }
+    },
+    "multicolumn_FYFgdE": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_LGFwjx": {
+          "type": "column",
+          "settings": {
+            "title": "Benefit 1",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WM7DUg": {
+          "type": "column",
+          "settings": {
+            "title": "Benefit 2",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_bihmUT": {
+          "type": "column",
+          "settings": {
+            "title": "Benefit 3",
+            "text": "<p>Pair text with an image to focus on your chosen product, collection, or blog post. Add details on availability, style, or even provide a review.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_LGFwjx",
+        "column_WM7DUg",
+        "column_bihmUT"
+      ],
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_JXJjza": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_LiCffA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 1",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_LNE7Xq": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 2",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_8XJk4k": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 3",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_6LKcJ6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 4",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_UkmmcN": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 5",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_m6cQDe": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 6",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_BkMXTP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Step 7",
+            "icon": "none",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_LiCffA",
+        "collapsible_row_LNE7Xq",
+        "collapsible_row_8XJk4k",
+        "collapsible_row_6LKcJ6",
+        "collapsible_row_UkmmcN",
+        "collapsible_row_m6cQDe",
+        "collapsible_row_BkMXTP"
+      ],
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "left",
+        "layout": "none",
+        "color_scheme": "scheme-3",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image": "shopify://shop_images/Keratin_Revolution_DSC09453.jpg",
+        "image_ratio": "small",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_dc93T8": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_MHm6mG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Here's the products you need:",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_MHm6mG"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 20,
+        "columns_desktop": 5,
+        "color_scheme": "",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "bulk",
+        "enable_filtering": false,
+        "filter_type": "horizontal",
+        "enable_sorting": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "multicolumn_FYFgdE",
+    "collapsible_content_JXJjza",
+    "rich_text_dc93T8",
+    "product-grid"
+  ]
+}

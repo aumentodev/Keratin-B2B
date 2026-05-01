@@ -1,0 +1,685 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "countdown_block_pnwt8y": {
+          "type": "countdown_block",
+          "disabled": true,
+          "settings": {
+            "enable_countdown_timer": true,
+            "countdown_text": "🎉  Black Friday Sale Live Now",
+            "countdown_date": "2025-12-01T23:59:59",
+            "background_color": "#121212",
+            "text_color": "#ffffff",
+            "font_size": 14,
+            "border_radius": 6
+          }
+        },
+        "loox_reviews_loox_rating_qNTK9F": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "clearpay_on_site_messaging_payments_messaging_4aea6R": {
+          "type": "shopify://apps/clearpay-on-site-messaging/blocks/payments-messaging/5d763983-d3e6-4888-9966-4e1170b26ae9",
+          "settings": {
+            "text_align": "inherit",
+            "margin_top": 16,
+            "margin_bottom": 16,
+            "color": "",
+            "size": "xs",
+            "intro_text": "or",
+            "show_interest_free": true,
+            "payment_amount_is_bold": true,
+            "show_with": true,
+            "logo_type": "compact-badge",
+            "logo_theme": "black-on-mint",
+            "modal_link_style": "circled-info-icon",
+            "modal_theme": "mint",
+            "breakpoint": 749,
+            "text_align_mobile": "inherit",
+            "margin_top_mobile": 16,
+            "margin_bottom_mobile": 16,
+            "show_lower_limit": true,
+            "show_upper_limit": true,
+            "show_if_outside_limits": true,
+            "product": "{{product}}"
+          }
+        },
+        "text_NKyimn": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.custom.short_description.value }}",
+            "text_style": "body"
+          }
+        },
+        "videowise_video_commerce_videowise_page_widgets_tbGzF4": {
+          "type": "shopify://apps/videowise-video-commerce/blocks/videowise-page-widgets/b48d6c0c-3e3f-4791-a9ab-a5ab7ec82f4d",
+          "settings": {
+            "videowise_embed": "<div class=\"reeview-app-widget\" id=\"reeview-app-widget_67c992bb564e3c003e23a9df\"></div>"
+          }
+        },
+        "collapsible-row-1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Product features",
+            "icon": "star",
+            "content": "{{ product.metafields.custom.product_feature_list | metafield_tag }}",
+            "page": "product-features"
+          }
+        },
+        "collapsible-row-2": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Usage Guidelines",
+            "icon": "check_mark",
+            "content": "<p>{{ product.metafields.custom.usage_guidelines | metafield_tag }}</p>",
+            "page": "merchandising-tips"
+          }
+        },
+        "collapsible_tab_PrEnQY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Product Description",
+            "icon": "heart",
+            "content": "{{ product.description }}",
+            "page": ""
+          }
+        },
+        "collapsible_tab_iPGFQY": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Delivery and return policy",
+            "icon": "truck",
+            "content": "<ul><li> Deadline for guaranteed Valentine’s Day delivery is Thursday 1pm (next-day delivery service)</li><li>Our standard estimate during this period is 1–2 working days.</li><li>Please note that our dispatch cut-off time is <strong>1pm, Monday to Thursday</strong>.<br/>   - Orders placed after 1pm will be processed on the <strong>next working day</strong>.<br/>On Fridays, the cut-off time is <strong>12pm</strong>.<br/>   - Orders placed after 12pm will be processed on <strong>Monday</strong>, or the next working day if Monday falls on a bank holiday.</li></ul>",
+            "page": ""
+          }
+        },
+        "variant_picker_8JB6Nx": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "buy_buttons_79mTQm": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true,
+            "note_content": "Are you a salon? Log in to see salon pricing or create an account.",
+            "login_text": "Salon Login",
+            "login_url": "/account/login",
+            "sign_up_text": "Register as a Salon",
+            "signup_url": "https://form.typeform.com/to/YpWaSnxL"
+          }
+        },
+        "custom_liquid_VJVn9h": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<div class=\"shop-close-content\"><strong>Easter Holiday Notice</strong> -Please note that our office and warehouse will be closed for the Easter holidays from <strong>Friday, April 3rd till Monday to April 6th.</strong></div>"
+          }
+        },
+        "text_Hieqt4": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "📢 Please allow <strong>3–5 days</strong> for delivery during the sales period.",
+            "text_style": "body"
+          }
+        },
+        "hulk_discounts_offer_table_block_7qe4PH": {
+          "type": "shopify://apps/hulk-discounts/blocks/offer_table_block/25745434-52e7-4378-88f1-890df18a0110",
+          "settings": {}
+        },
+        "complementary_zzHTze": {
+          "type": "complementary",
+          "settings": {
+            "block_heading": "Pairs well with",
+            "make_collapsible_row": false,
+            "icon": "price_tag",
+            "product_list_limit": 10,
+            "products_per_page": 3,
+            "pagination_style": "counter",
+            "image_ratio": "square",
+            "enable_quick_add": false
+          }
+        }
+      },
+      "block_order": [
+        "countdown_block_pnwt8y",
+        "loox_reviews_loox_rating_qNTK9F",
+        "title",
+        "price",
+        "clearpay_on_site_messaging_payments_messaging_4aea6R",
+        "text_NKyimn",
+        "videowise_video_commerce_videowise_page_widgets_tbGzF4",
+        "collapsible-row-1",
+        "collapsible-row-2",
+        "collapsible_tab_PrEnQY",
+        "collapsible_tab_iPGFQY",
+        "variant_picker_8JB6Nx",
+        "buy_buttons_79mTQm",
+        "custom_liquid_VJVn9h",
+        "text_Hieqt4",
+        "hulk_discounts_offer_table_block_7qe4PH",
+        "complementary_zzHTze"
+      ],
+      "custom_css": [],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "",
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_fit": "cover",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "mobile_thumbnails": "hide",
+        "hide_variants": true,
+        "enable_video_looping": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "countdown_UcBBcn": {
+      "type": "countdown",
+      "disabled": true,
+      "name": "Countdown",
+      "settings": {
+        "page_width_unable": false,
+        "inner_page_width_unable": true,
+        "border_radius": 0,
+        "enable_countdown_timer": true,
+        "viewing_text": "🔥 23 people viewing this deal now",
+        "countdown_date": "2025-12-01T23:59:59",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "font_size_desktop": 18,
+        "padding_top_desktop": 22,
+        "padding_bottom_desktop": 22,
+        "margin_top_desktop": 10,
+        "margin_bottom_desktop": 50,
+        "font_size_mobile": 12,
+        "padding_top_mobile": 12,
+        "padding_bottom_mobile": 12,
+        "margin_top_mobile": 20,
+        "margin_bottom_mobile": 20
+      }
+    },
+    "multicolumn_YQMgdH": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_9Qh73r": {
+          "type": "column",
+          "settings": {
+            "title": "",
+            "text": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_imnziV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/PHOTO-2025-05-12-09-44-07.webp",
+            "title": "<strong>Problem:</strong>",
+            "text": "<p>Traveling often leaves hair feeling dry, frizzy, and unmanageable due to changes in water, climate, and routine.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_4QCDRB": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/PHOTO-2025-05-12-09-44-07_5_61e322f2-7686-4dc0-8109-7f6058140281.webp",
+            "title": "<strong>Solution:</strong>",
+            "text": "<p>The Jet Set Kit restores moisture, protects against damage, and keeps your hair looking styled and healthy from takeoff to touch-down.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_9Qh73r",
+        "column_imnziV",
+        "column_4QCDRB"
+      ],
+      "name": "t:sections.multicolumn.presets.name",
+      "settings": {
+        "title": "",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "portrait",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "ss_before_after_5_f4xtLF": {
+      "type": "ss-before-after-5",
+      "blocks": {
+        "item_bxaQxj": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Includes Best-Selling Silk Coat Transformating Spray",
+            "text": "Featuring our cult-favorite finishing product loved for its instant shine, frizz control, and lightweight feel.",
+            "column": "1"
+          }
+        },
+        "item_kNVFwj": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Salon-Grade Results, Travel-Sized Convenience",
+            "text": "Enjoy professional haircare wherever you go — all essentials in TSA-friendly sizes.",
+            "column": "1"
+          }
+        },
+        "item_C7Ci8j": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Complete Care in One Kit",
+            "text": "Cleanse, condition, repair, and protect with four high-performance formulas designed to work synergistically.",
+            "column": "1"
+          }
+        },
+        "item_RL4TUp": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Infused with Advanced Keratin & Nutrients",
+            "text": "Rebuilds strength, smooths frizz, and deeply nourishes even the most travel-stressed hair.",
+            "column": "2"
+          }
+        },
+        "item_JyytFn": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Perfect for All Hair Types",
+            "text": "Whether your hair is curly, straight, color-treated, or keratin-treated — this kit delivers transformative results.",
+            "column": "2"
+          }
+        },
+        "item_WjMaHK": {
+          "type": "item",
+          "settings": {
+            "icon": "none",
+            "title": "Cruelty-Free & Clean Formulas",
+            "text": "Free from SLS and SLES and harsh chemicals — just clean, conscious beauty that performs.",
+            "column": "2"
+          }
+        }
+      },
+      "block_order": [
+        "item_bxaQxj",
+        "item_kNVFwj",
+        "item_C7Ci8j",
+        "item_RL4TUp",
+        "item_JyytFn",
+        "item_WjMaHK"
+      ],
+      "name": "SS - Before / After #5",
+      "settings": {
+        "content_align": "center",
+        "content_align_mobile": "center",
+        "title": "<p>Jet Set Kit</p>",
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 36,
+        "title_size_mobile": 26,
+        "title_height": 130,
+        "text": "<p>Here's why over 10 000 use KR as part of their daily routine</p>",
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 14,
+        "text_size_mobile": 16,
+        "text_height": 130,
+        "text_margin_top": 20,
+        "text_margin_top_mobile": 16,
+        "body_gap": 100,
+        "body_gap_mobile": 24,
+        "body_margin_top": 50,
+        "body_margin_top_mobile": 30,
+        "items_gap": 30,
+        "items_gap_mobile": 30,
+        "item_content_align": "left",
+        "item_content_align_mobile": "center",
+        "icon_size": 44,
+        "icon_size_mobile": 36,
+        "item_title_custom": false,
+        "item_title_font": "josefin_sans_n4",
+        "item_title_size": 14,
+        "item_title_size_mobile": 14,
+        "item_title_height": 130,
+        "item_title_margin_top": 10,
+        "item_title_margin_top_mobile": 10,
+        "item_text_custom": false,
+        "item_text_font": "josefin_sans_n4",
+        "item_text_size": 13,
+        "item_text_size_mobile": 13,
+        "item_text_height": 150,
+        "item_text_margin_top": 10,
+        "item_text_margin_top_mobile": 10,
+        "left_image": "shopify://shop_images/PHOTO-2025-05-12-09-44-07_5_61e322f2-7686-4dc0-8109-7f6058140281.webp",
+        "right_image": "shopify://shop_images/PHOTO-2025-05-12-09-44-07_6.webp",
+        "image_radius": 500,
+        "image_border_thickness": 0,
+        "image_ratio": "square",
+        "image_ratio_mobile": "square",
+        "btn_size": 56,
+        "btn_size_mobile": 56,
+        "btn_arrow_size": 80,
+        "btn_arrow_size_mobile": 80,
+        "btn_border_thickness": 0,
+        "title_color": "#2e2a39",
+        "text_color": "#625f6b",
+        "icon_color": "#000000",
+        "item_title_color": "#2e2a39",
+        "item_text_color": "#625f6b",
+        "btn_bg_color": "#ffffff",
+        "btn_arrow_color": "#000000",
+        "btn_border_color": "#000000",
+        "line_color": "#ffffff",
+        "image_border_color": "#000000",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": false,
+        "content_width": 120,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": true
+      }
+    },
+    "rich_text_F8ieDA": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_9qwrLh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Product Description",
+            "heading_size": "h1"
+          }
+        },
+        "text_6BiWBr": {
+          "type": "text",
+          "settings": {
+            "text": "{{ product.metafields.custom.product_extended_description | metafield_tag }}"
+          }
+        }
+      },
+      "block_order": [
+        "heading_9qwrLh",
+        "text_6BiWBr"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "quick-order-list": {
+      "type": "quick-order-list",
+      "settings": {
+        "show_image": true,
+        "show_sku": true,
+        "color_scheme": "scheme-2",
+        "padding_top": 36,
+        "padding_bottom": 16
+      }
+    },
+    "ss_faq_9_XhDpmh": {
+      "type": "ss-faq-9",
+      "blocks": {
+        "heading_CfLHW7": {
+          "type": "heading",
+          "settings": {
+            "heading": "<h2>Have Questions?<br/>We Have Answers.</h2>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 48,
+            "heading_size_mobile": 30,
+            "heading_height": 130,
+            "heading_mt": 0,
+            "heading_mt_mobile": 0,
+            "heading_align": "left",
+            "heading_align_mobile": "center",
+            "heading_color": "#121212"
+          }
+        },
+        "item_9rbXHf": {
+          "type": "item",
+          "settings": {
+            "question": "Is this kit safe for keratin-treated hair?",
+            "answer": "<p>Absolutely. All products are specially formulated to extend the life of keratin treatments and keep hair smooth and nourished.</p>"
+          }
+        },
+        "item_jbkNJG": {
+          "type": "item",
+          "settings": {
+            "question": "Are the bottles travel size compliant?",
+            "answer": "<p>Yes! Each product is under 100ml, making it perfect for carry-on luggage and air travel.</p>"
+          }
+        },
+        "item_JcHBVE": {
+          "type": "item",
+          "settings": {
+            "question": "Can I use this kit daily?",
+            "answer": "<p>Yes. The formulas are gentle enough for everyday use while delivering professional results.</p>"
+          }
+        },
+        "item_6RjcUF": {
+          "type": "item",
+          "settings": {
+            "question": "Will this help with frizz and dryness?",
+            "answer": "<p>Definitely. The Smooth & Moisture duo and Silk Coat Transforming Spray target frizz and dryness while locking in hydration.</p>"
+          }
+        },
+        "item_wyXgqm": {
+          "type": "item",
+          "settings": {
+            "question": "Can I use the Nutrition & Repair Mask in place of conditioner?",
+            "answer": "<p>Yes! Use it 1–2 times per week as a deeper conditioning treatment to boost repair and resilience.</p>"
+          }
+        },
+        "item_jDNjtx": {
+          "type": "item",
+          "settings": {
+            "question": "Is the kit suitable for color-treated hair?",
+            "answer": "<p>Yes. It’s color-safe and free from harsh sulfates that strip color, helping to maintain vibrancy.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CfLHW7",
+        "item_9rbXHf",
+        "item_jbkNJG",
+        "item_JcHBVE",
+        "item_6RjcUF",
+        "item_wyXgqm",
+        "item_jDNjtx"
+      ],
+      "name": "SS - FAQ #9",
+      "settings": {
+        "body_gap": 30,
+        "body_gap_mobile": 20,
+        "body_radius": 40,
+        "faq_position": "right",
+        "faq_position_mobile": "bottom",
+        "item_padding_vertical": 20,
+        "item_padding_vertical_mobile": 20,
+        "item_padding_horizontal": 20,
+        "item_padding_horizontal_mobile": 20,
+        "item_mt": 10,
+        "item_radius": 10,
+        "item_border_thickness": 0,
+        "item_shadow": true,
+        "question_custom": false,
+        "question_font": "josefin_sans_n4",
+        "question_size": 18,
+        "question_size_mobile": 14,
+        "question_height": 130,
+        "arrow_size": 24,
+        "arrow_size_mobile": 24,
+        "arrow_border_thickness": 0,
+        "answer_custom": false,
+        "answer_font": "josefin_sans_n4",
+        "answer_size": 16,
+        "answer_size_mobile": 12,
+        "answer_height": 170,
+        "answer_padding_top": 16,
+        "item_bg_color": "#ffffff",
+        "item_border_color": "#000000",
+        "question_color": "#121212",
+        "arrow_color": "#757575",
+        "arrow_border_color": "#6c584c",
+        "answer_color": "#757575",
+        "background_color": "#a6a6a6",
+        "background_gradient": "",
+        "border_color": "#000000",
+        "margin_top": 16,
+        "margin_bottom": 16,
+        "margin_horizontal": 4,
+        "margin_horizontal_mobile": 1.5,
+        "padding_top": 60,
+        "padding_bottom": 60,
+        "padding_horizontal": 6,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 120,
+        "border_thickness": 0
+      }
+    },
+    "1729718174e5dfc986": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_dynamic_section_6LwCBE": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_dynamic_section_6LwCBE"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "heading": "<strong>Our KR favourites that you will love....</strong>",
+        "heading_size": "h2",
+        "products_to_show": 5,
+        "columns_desktop": 5,
+        "color_scheme": "scheme-1",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "quick_add": "none",
+        "quick_btn_bg_color": "",
+        "quick_btn_text_color": "",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 44
+      }
+    },
+    "17297181730a2e34f1": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_dynamic_section_fn3fjx": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "reviews_to_display": "",
+            "default_tab": "automatic",
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_dynamic_section_fn3fjx"
+      ],
+      "settings": {
+        "include_margins": true
+      }
+    }
+  },
+  "order": [
+    "main",
+    "countdown_UcBBcn",
+    "multicolumn_YQMgdH",
+    "ss_before_after_5_f4xtLF",
+    "rich_text_F8ieDA",
+    "quick-order-list",
+    "ss_faq_9_XhDpmh",
+    "1729718174e5dfc986",
+    "related-products",
+    "17297181730a2e34f1"
+  ]
+}

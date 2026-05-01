@@ -1,0 +1,396 @@
+{{ 'featured-collection-bundle.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+	assign section_heading = section.settings.heading
+	assign section_description = section.settings.description
+	assign disable_top_spacing = section.settings.disable_top_spacing
+	assign disable_bottom_spacing = section.settings.disable_bottom_spacing
+-%}
+
+<div class="featured-collection-bundle section-spacing{% if disable_top_spacing %} section-spacing--disable-top{% endif %}{% if disable_bottom_spacing %} section-spacing--disable-bottom{% endif %}">
+	<div class="container">
+		<div class="small-12 columns">
+            
+            <!-- Bundle Content -->
+            <div class="bundle-content">
+                    <!-- Section Header -->
+                    {% if section_heading != blank %}
+                        <div class="headline {% if settings.animations %} scroll-trigger animate--slide-in {% endif %} {% if settings.disabled_animations_on_mobile %} disabled-on-mobile {% endif %}">
+                          {% render 'simple-block', prefix: 'headline', title: section_heading %}
+                        </div>
+                    {% endif %}
+                    
+                    {% if section_description != blank %}
+                        <div class="bundle-description">
+                            {{ section_description }}
+                        </div>
+                    {% endif %}
+                    
+                    <div class="bundle-builder-container">
+                        <!-- Bundle Tabs -->
+                        <div class="bundle-tabs">
+                            <div class="bundle-tabs__header">
+                                {%- if section.blocks.size > 1 -%}
+                                {%- for block in section.blocks -%}
+                                    {%- if block.type == 'collection' and block.settings.collection != blank -%}
+                                        <button class="bundle-tab{% if forloop.first %} active{% endif %}" 
+                                                data-tab="{{ forloop.index0 }}" 
+                                                data-collection="{{ block.settings.collection.handle }}"
+                                                data-min-products="{{ block.settings.min_products }}"
+                                                data-max-products="{{ block.settings.max_products }}"
+                                                data-auto-next="{{ block.settings.auto_next }}">
+                                                    <span class="bundle-tab__title">{{ block.settings.heading | default: block.settings.collection.title }}</span>
+                                                    <span class="bundle-tab__count">(<span class="selected-count">0</span>/{{ block.settings.max_products }})</span>
+                                        </button>
+                                    {%- endif -%}
+                                {%- endfor -%}
+                                {%- endif -%}
+                            </div>
+                        </div>
+                        
+                        <!-- Bundle Products Area -->
+                        <div class="bundle-products-area">
+                            {%- for block in section.blocks -%}
+                                {%- if block.type == 'collection' and block.settings.collection != blank -%}
+                                    {%- liquid
+                                        assign collection = block.settings.collection
+                                        assign product_limit = block.settings.product_limit
+                                        assign columns_class = 'medium-6 large-4'
+                                        
+                                        assign product_card_columns = settings.product_card_columns
+                                        if product_card_columns == '2'
+                                            assign product_card_mobile_columns_class = 'small-6 '
+                                        else
+                                            assign product_card_mobile_columns_class = 'small-12 '
+                                        endif
+                                        
+                                        assign columns_class = columns_class | prepend: product_card_mobile_columns_class
+                                       
+                                    -%}
+                                    
+                                    <div class="bundle-tab-content{% if forloop.first %} active{% endif %}" 
+                                         data-tab="{{ forloop.index0 }}"
+                                         data-collection="{{ collection.handle }}"
+                                         data-min-products="{{ block.settings.min_products }}"
+                                         data-max-products="{{ block.settings.max_products }}"
+                                         data-auto-next="{{ block.settings.auto_next }}">
+                                        
+                                        <div class="bundle-tab-header">
+                                            <h3 class="bundle-tab-title">{{ block.settings.heading | default: collection.title }}</h3>
+                                            <p class="bundle-tab-description">
+                                                {%- unless block.settings.min_products == block.settings.max_products -%}
+                                                Select {{ block.settings.min_products }} to {{ block.settings.max_products }} product{% if block.settings.max_products > 1 %}s{% endif %}
+                                                {%- else -%}
+                                                Select {{ block.settings.min_products }} product{% if block.settings.min_products > 1 %}s{% endif %}
+                                                {%- endunless -%}
+                                            </p>
+                                        </div>
+
+                                        <div class="bundle-products-grid" >
+                                            <div class="products row">
+                                                {%- for product in collection.products limit: product_limit -%}
+                                                    <div class="product-column">
+                                                        {% render 'card-bundle', card_product: product %}
+                                                    </div>
+                                                {%- endfor -%}
+                                            </div>
+                                        </div>
+                                    </div>
+                                {%- endif -%}
+                            {%- endfor -%}
+                        </div>
+
+                        <!-- Bundle Drawer -->
+                        <div class="product-bundle-drawer" data-section-heading="{{ section_heading | escape }}">
+                            {% render 'product-bundle-drawer'%}
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script>
+// Bundle Tab Management
+class BundleTabManager {
+  constructor() {
+    this.currentTab = 0;
+    this.tabs = document.querySelectorAll('.bundle-tab');
+    this.tabContents = document.querySelectorAll('.bundle-tab-content');
+    this.bundleManager = window.bundleManager;
+    
+    this.init();
+  }
+
+  init() {
+    this.bindEvents();
+    this.updateTabStates();
+  }
+
+  bindEvents() {
+    // Tab click events
+    this.tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => {
+        this.switchTab(index);
+      });
+    });
+
+    // Listen for bundle changes
+    if (this.bundleManager) {
+      document.addEventListener('bundle:updated', () => {
+        this.updateTabStates();
+      });
+    }
+  }
+
+  switchTab(tabIndex) {
+    // Remove active class from all tabs and contents
+    this.tabs.forEach(tab => tab.classList.remove('active'));
+    this.tabContents.forEach(content => content.classList.remove('active'));
+    
+    // Add active class to selected tab and content
+    this.tabs[tabIndex].classList.add('active');
+    this.tabContents[tabIndex].classList.add('active');
+    
+    this.currentTab = tabIndex;
+  }
+
+  updateTabStates() {
+    if (!this.bundleManager) return;
+
+    this.tabs.forEach((tab, index) => {
+      const collectionHandle = tab.dataset.collection;
+      const minProducts = parseInt(tab.dataset.minProducts);
+      const maxProducts = parseInt(tab.dataset.maxProducts);
+      
+      // Count products in this collection
+      const collectionItems = this.bundleManager.bundleItems.filter(item => {
+        return item.collectionHandle === collectionHandle;
+      });
+      
+      const selectedCount = collectionItems.length;
+      const countElement = tab.querySelector('.selected-count');
+      if (countElement) {
+        countElement.textContent = selectedCount;
+      }
+      
+      // Update tab state
+      tab.classList.remove('completed', 'incomplete');
+      
+      if (selectedCount >= minProducts && selectedCount <= maxProducts) {
+        tab.classList.add('completed');
+      } else if (selectedCount > 0) {
+        tab.classList.add('incomplete');
+      }
+    });
+  }
+
+  autoAdvance() {
+    const currentTabContent = this.tabContents[this.currentTab];
+    const autoNext = currentTabContent.dataset.autoNext === 'true';
+    
+    if (autoNext && this.currentTab < this.tabs.length - 1) {
+      // Check if current tab requirements are met
+      const minProducts = parseInt(currentTabContent.dataset.minProducts);
+      const maxProducts = parseInt(currentTabContent.dataset.maxProducts);
+      const collectionHandle = currentTabContent.dataset.collection;
+      
+      const collectionItems = this.bundleManager.bundleItems.filter(item => {
+        return item.collectionHandle === collectionHandle;
+      });
+      
+      const selectedCount = collectionItems.length;
+      
+      if (selectedCount >= minProducts && selectedCount <= maxProducts) {
+        // Auto advance to next tab
+        setTimeout(() => {
+          this.switchTab(this.currentTab + 1);
+        }, 500);
+      }
+    }
+  }
+}
+
+// Sticky Drawer Management
+class StickyDrawerManager {
+  constructor() {
+    this.drawer = document.querySelector('.product-bundle-drawer');
+    this.section = document.querySelector('.featured-collection-bundle');
+    this.isDesktop = window.innerWidth >= 769;
+    
+    this.init();
+  }
+
+  init() {
+    if (this.isDesktop && this.drawer && this.section) {
+      this.bindEvents();
+      this.updateStickyPosition();
+    }
+  }
+
+  bindEvents() {
+    window.addEventListener('scroll', () => {
+      this.updateStickyPosition();
+    });
+    
+    window.addEventListener('resize', () => {
+      this.isDesktop = window.innerWidth >= 769;
+      if (this.isDesktop) {
+        this.updateStickyPosition();
+      }
+    });
+  }
+
+  updateStickyPosition() {
+    if (!this.isDesktop || !this.drawer || !this.section) return;
+
+    const sectionRect = this.section.getBoundingClientRect();
+    const drawerRect = this.drawer.getBoundingClientRect();
+    const headerHeight = 90; // Adjust based on your header height
+    const viewportHeight = window.innerHeight;
+    
+    // Calculate section boundaries
+    const sectionTop = sectionRect.top + window.scrollY;
+    const sectionBottom = sectionTop + sectionRect.height;
+    const currentScrollY = window.scrollY;
+    
+    // Calculate sticky boundaries
+    const stickyTop = headerHeight;
+    const stickyBottom = viewportHeight - headerHeight;
+    
+    // Check if drawer should be sticky
+    if (currentScrollY + stickyTop < sectionTop) {
+      // Above section - stick to top
+      this.drawer.style.position = 'absolute';
+      this.drawer.style.top = '0px';
+      this.drawer.style.bottom = 'auto';
+    } else if (currentScrollY + stickyBottom > sectionBottom) {
+      // Below section - stick to bottom
+      this.drawer.style.position = 'absolute';
+      this.drawer.style.top = 'auto';
+      this.drawer.style.bottom = '0px';
+    } else {
+      // Within section - use sticky positioning
+      this.drawer.style.position = 'sticky';
+      this.drawer.style.top = `${stickyTop}px`;
+      this.drawer.style.bottom = 'auto';
+    }
+  }
+}
+
+// Initialize when DOM is ready
+document.addEventListener('DOMContentLoaded', () => {
+  window.bundleTabManager = new BundleTabManager();
+  window.stickyDrawerManager = new StickyDrawerManager();
+});
+</script>
+
+{% schema %}
+{
+  "name": "Bundle Builder",
+  "class": "section-featured-collection",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Build Your Bundle",
+      "info": "Wrap your text between | to use body font. For example: Heading |continued|"
+    },
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Description",
+      "default": "<p>Select products from each category to create your perfect bundle.</p>"
+    },
+    {
+      "type": "header",
+      "content": "Spacing"
+    },
+    {
+      "type": "checkbox",
+      "id": "disable_top_spacing",
+      "default": false,
+      "label": "Remove top spacing"
+    },
+    {
+      "type": "checkbox",
+      "id": "disable_bottom_spacing",
+      "default": false,
+      "label": "Remove bottom spacing"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "collection",
+      "name": "Collection",
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Tab Heading",
+          "default": "Category",
+          "info": "Leave blank to use collection title"
+        },
+        {
+          "type": "collection",
+          "id": "collection",
+          "label": "Collection"
+        },
+        {
+          "type": "range",
+          "id": "product_limit",
+          "min": 4,
+          "max": 24,
+          "step": 2,
+          "label": "Maximum products to show",
+          "default": 8
+        },
+        {
+          "type": "range",
+          "id": "min_products",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Minimum products required",
+          "default": 1
+        },
+        {
+          "type": "range",
+          "id": "max_products",
+          "min": 1,
+          "max": 10,
+          "step": 1,
+          "label": "Maximum products allowed",
+          "default": 1
+        },
+        {
+          "type": "checkbox",
+          "id": "auto_next",
+          "default": false,
+          "label": "Auto advance to next tab when requirements met"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Bundle Builder",
+      "blocks": [
+        {
+          "type": "collection"
+        },
+        {
+          "type": "collection"
+        },
+        {
+          "type": "collection"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %} 

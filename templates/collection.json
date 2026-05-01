@@ -1,0 +1,253 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "banner": {
+      "type": "main-collection-banner",
+      "custom_css": [],
+      "settings": {
+        "show_collection_description": true,
+        "show_collection_image": true,
+        "color_scheme": "scheme-4",
+        "mobile_overlay": "overlay",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "mpadding_top": 0,
+        "mpadding_bottom": 0
+      }
+    },
+    "collection_icon_list_mgkYNz": {
+      "type": "collection-icon-list",
+      "blocks": {
+        "icon_Xw4fyP": {
+          "type": "Icon",
+          "settings": {
+            "collection_object": "shop-all",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_B9YFgg": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "bundles",
+            "coll_ttl": "<p>Black Friday Bundles</p>",
+            "coll_link": ""
+          }
+        },
+        "icon_Fm6gYn": {
+          "type": "Icon",
+          "settings": {
+            "collection_object": "segment-bundle",
+            "coll_ttl": "<p>Bundles</p>",
+            "coll_link": ""
+          }
+        },
+        "icon_PHGgKH": {
+          "type": "Icon",
+          "settings": {
+            "collection_object": "professional-treatments",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_wWgrzm": {
+          "type": "Icon",
+          "settings": {
+            "collection_object": "retail-products",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_ECch9k": {
+          "type": "Icon",
+          "settings": {
+            "collection_object": "salon-essentials",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_xayJEM": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "bundles",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_xGm3Kd": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "professional-treatments",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_JrENiU": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "retail-products",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_KaiW8z": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "bundles",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_nfMqJt": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "professional-treatments",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        },
+        "icon_D8p7Uq": {
+          "type": "Icon",
+          "disabled": true,
+          "settings": {
+            "collection_object": "retail-products",
+            "coll_ttl": "",
+            "coll_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "icon_Xw4fyP",
+        "icon_B9YFgg",
+        "icon_Fm6gYn",
+        "icon_PHGgKH",
+        "icon_wWgrzm",
+        "icon_ECch9k",
+        "icon_xayJEM",
+        "icon_xGm3Kd",
+        "icon_JrENiU",
+        "icon_KaiW8z",
+        "icon_nfMqJt",
+        "icon_D8p7Uq"
+      ],
+      "name": "Collection Icon List",
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "title_alignment": "left",
+        "mobile_title_alignment": "center",
+        "color_scheme": "",
+        "boredr_color": "#cccccc",
+        "active_boredr_color": "#000000",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "mobile_padding_top": 16,
+        "mobile_padding_bottom": 24
+      }
+    },
+    "product-grid": {
+      "type": "main-collection-product-grid",
+      "settings": {
+        "products_per_page": 24,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": false,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "quick_add_bg_color": "#cccccc",
+        "quick_add_text_color": "#666666",
+        "enable_filtering": true,
+        "filter_type": "drawer",
+        "enable_sorting": true,
+        "product_count_show": false,
+        "columns_mobile": "2",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_ieUT3g": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_LNYhew": {
+          "type": "heading",
+          "settings": {
+            "heading": "Lorem Ipsum is simply",
+            "heading_size": "h1"
+          }
+        },
+        "text_nDqgN4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,</p>"
+          }
+        },
+        "button_yVCtBg": {
+          "type": "button",
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_LNYhew",
+        "text_nDqgN4",
+        "button_yVCtBg"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "custom_rich_text_VNeGby": {
+      "type": "custom-rich-text",
+      "disabled": true,
+      "name": "Custom Rich Text",
+      "settings": {
+        "heading": "Lorem Ipsum Is Simply",
+        "content": "<p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,<br/>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,<br/><br/></p>",
+        "color-scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "read_more_text": "Read more",
+        "read_less_text": "Read less",
+        "mpadding_top": 30,
+        "mpadding_bottom": 30,
+        "padding_top": 40,
+        "padding_bottom": 40
+      }
+    }
+  },
+  "order": [
+    "banner",
+    "collection_icon_list_mgkYNz",
+    "product-grid",
+    "rich_text_ieUT3g",
+    "custom_rich_text_VNeGby"
+  ]
+}

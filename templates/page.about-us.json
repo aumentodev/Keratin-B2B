@@ -1,0 +1,266 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_fNYQND": {
+      "type": "image-with-text",
+      "blocks": {
+        "caption_Liyq68": {
+          "type": "caption",
+          "settings": {
+            "caption": "Our Story",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading_AqapUX": {
+          "type": "heading",
+          "settings": {
+            "heading": "Revolutionising Smoother, Healthier Hair",
+            "heading_size": "h2"
+          }
+        },
+        "text_JbLqMe": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Keratin Revolution, we believe every hairstylist should have access to cutting-edge treatments that deliver exceptional results with ease. Our journey began with a simple mission: to create professional keratin treatments and haircare solutions that truly transform hair—leaving it smoother, stronger, and healthier without compromise.</p><p>The Vision Behind the Revolution</p><p>Founder Ben, a dedicated innovator in the hair industry, spent years perfecting the art of keratin smoothing. But he knew there had to be a better way—one that combined salon-quality results with cleaner, more advanced formulations. Determined to raise the standard, he set out on a global journey to seek the best knowledge, techniques, and ingredients from leading hair scientists, chemists, and industry pioneers.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "caption_Liyq68",
+        "heading_AqapUX",
+        "text_JbLqMe"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/gDflqoV1.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_JQrLff": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_tGLRg9": {
+          "type": "heading",
+          "settings": {
+            "heading": "From Brazil to the United States to Europe,",
+            "heading_size": "h2"
+          }
+        },
+        "text_Cd7tjU": {
+          "type": "text",
+          "settings": {
+            "text": "Ben explored the latest advancements in smoothing technology, studied different hair types and textures, and worked closely with top stylists to understand the real needs of professionals. This relentless pursuit of excellence led to the development of Keratin Revolution—a brand built on innovation, performance, and salon success.",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_tGLRg9",
+        "text_Cd7tjU"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/60850-min.jpg",
+        "image_overlay_opacity": 70,
+        "image_height": "small",
+        "desktop_content_position": "bottom-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-4",
+        "background_color_moblie": "",
+        "text_color_moblie": "",
+        "button_bg_color": "",
+        "button_txt_color": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_with_text_MNUz8y": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_atEYNm": {
+          "type": "heading",
+          "settings": {
+            "heading": "The Science of Transformation",
+            "heading_size": "h1"
+          }
+        },
+        "text_iQJy7j": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At Keratin Revolution, we believe that incredible hair starts with high-performance formulas. Every product we create is the result of extensive research, testing, and collaboration with expert stylists. We meticulously select the finest keratin proteins, amino acids, and botanical extracts to ensure our treatments deliver long-lasting smoothness, shine, and strength while being gentle on both hair and professionals.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_atEYNm",
+        "text_iQJy7j"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/IMG_9881.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_9DRDfB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Vappg4": {
+          "type": "heading",
+          "settings": {
+            "heading": "Empowering Stylists, Elevating Salons",
+            "heading_size": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Vappg4"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 4
+      }
+    },
+    "multirow_YgkxVn": {
+      "type": "multirow",
+      "blocks": {
+        "row_p4rphY": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/EyQWtOYj.png",
+            "caption": "",
+            "heading": "We Empower Professionals",
+            "text": "<p>We don’t just create products—we empower professionals. Keratin Revolution is more than a brand; it’s a movement designed to help stylists master their craft, grow their businesses, and deliver results their clients love. Our commitment extends beyond our treatments to world-class education, ongoing support, and a thriving community of keratin specialists.</p>",
+            "button_label": "Open Pro Account",
+            "button_link": "https://form.typeform.com/to/YpWaSnxL"
+          }
+        },
+        "row_TxLCxA": {
+          "type": "row",
+          "settings": {
+            "image": "shopify://shop_images/ybyjkmkm.png",
+            "caption": "",
+            "heading": "",
+            "text": "<p>Today, Keratin Revolution is trusted by top salons and stylists worldwide, redefining what’s possible with keratin smoothing. Whether you’re looking to transform your clients’ hair, expand your service offerings, or stay ahead in the industry, we’re here to support your journey every step of the way.</p>",
+            "button_label": "",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_p4rphY",
+        "row_TxLCxA"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h2",
+        "text_style": "body",
+        "button_style": "primary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "scheme-1",
+        "row_color_scheme": "scheme-1",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_VBdwQg": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_iMEh9F": {
+          "type": "heading",
+          "settings": {
+            "heading": "Welcome to Keratin Revolution",
+            "heading_size": "h1"
+          }
+        },
+        "text_D4DhTE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Where science meets artistry, and every strand tells a story of strength, beauty, and confidence</p>"
+          }
+        },
+        "button_hJTyPb": {
+          "type": "button",
+          "settings": {
+            "button_label": "Explore Our Products",
+            "button_link": "shopify://collections/all",
+            "button_style_secondary": false,
+            "button_label_2": "Join Our Training",
+            "button_link_2": "shopify://pages/education",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_iMEh9F",
+        "text_D4DhTE",
+        "button_hJTyPb"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_fNYQND",
+    "image_banner_JQrLff",
+    "image_with_text_MNUz8y",
+    "rich_text_9DRDfB",
+    "multirow_YgkxVn",
+    "rich_text_VBdwQg"
+  ]
+}

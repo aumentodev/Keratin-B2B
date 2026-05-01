@@ -1,0 +1,413 @@
+{{ 'swiper.css' | asset_url | stylesheet_tag }}
+{{ 'shoppable-image.css' | asset_url | stylesheet_tag }}
+{{ 'section-video-carousel.css' | asset_url | stylesheet_tag }}
+{{ 'section-shoppable-video.css' | asset_url | stylesheet_tag }}
+
+<script src="{{ 'video-controls.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'video-reels.js' | asset_url }}" defer="defer"></script>
+<script src="{{ 'quick-add.js' | asset_url }}" defer="defer"></script>
+
+{% assign background_rgb = section.settings['color-overlay'] | color_to_rgb %}
+{% assign text_rgb = section.settings['color-body-text'] | color_to_rgb %}
+
+<style>
+  [data-section-id="{{ section.id }}"]
+  {
+
+  {% if section.settings.margin-top %}
+      --section-gap-top: {{ section.settings.margin-top }}px;
+  {% endif %}
+
+  {% if section.settings.margin-bottom %}
+      --section-gap-bottom: {{ section.settings.margin-bottom }}px;
+  {% endif %}
+
+  {% if background_rgb != 'rgba(0, 0, 0, 0.0)' %}
+    --color-background: {{ section.settings.background_color }};
+  {% endif %}
+
+  --product-card-color-background: {{ section.settings.product_card_background }};
+
+  }
+
+  @media screen and (max-width: 899px){
+    [data-section-id="{{ section.id }}"] {
+      {% if section.settings.mobile-margin-top %}
+        padding-top: {{ section.settings.mobile-margin-top }}px;
+      {% endif %}
+
+      {% if section.settings.mobile-margin-bottom %}
+        padding-bottom: {{ section.settings.mobile-margin-bottom }}px;
+      {% endif %}
+    }
+  }
+
+  [data-section-id="{{ section.id }}"]
+  {
+    {% if text_rgb != 'rgba(0, 0, 0, 0.0)' %}
+      --color-custom-text: {{ section.settings.color-body-text }};
+      --color-price: {{ section.settings.color-body-text }};
+    {% endif %}
+  }
+</style>
+
+<video-reels
+  data-section-id="{{ section.id }}"
+  class="section-content video-reels wt-slider--wrapper {% if settings.animations %} scroll-trigger animate--slide-in {% endif %} {% if settings.disabled_animations_on_mobile %} disabled-on-mobile {% endif %}"
+>
+  {% if section.settings.heading != blank %}
+    <div class="headline {% if settings.animations %} scroll-trigger animate--slide-in {% endif %} {% if settings.disabled_animations_on_mobile %} disabled-on-mobile {% endif %}">
+      {{ section.settings.heading }}
+    </div>
+  {% endif %}
+
+  <slideshow-section class="wt-slider {% if settings.animations %}scroll-trigger animate--slide-in {% if settings.disabled_animations_on_mobile %} disabled-on-mobile {% endif %}{% endif %}">
+    <div data-swiper class="wt-slider__container wt-slider__container--video-carousel" data-sound="off">
+      <div data-swiper-container class="video-reels__container">
+        {% for i in (1..3) %}
+        {% for block in section.blocks %}
+          <div
+            data-swiper-slide
+            data-block-id="{{ block.id }}"
+            class="video-carousel"
+          >
+            <div
+              class="video-container"
+            >
+              <low-power-video>
+                <video-controls data-video-click="false">
+                  <div class="wt-video__movie wt-video__movie--shopify-video wt-video__item {% if block.settings.video_hosted == nil %} wt-video__movie--placeholder {% endif %}">
+                    {% if section.settings.video_button %}
+                      <button
+                        class="shoppable-video__control-button shoppable-video__control-button--play"
+                      >
+                        <span class="shoppable-video__icon-play">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            aria-hidden="true"
+                            focusable="false"
+                            role="presentation"
+                            class="icon icon-play"
+                            fill="none"
+                            viewBox="0 0 10 14"
+                          >
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M1.48177 0.814643C0.81532 0.448245 0 0.930414 0 1.69094V12.2081C0 12.991 0.858787 13.4702 1.52503 13.0592L10.5398 7.49813C11.1918 7.09588 11.1679 6.13985 10.4965 5.77075L1.48177 0.814643Z" fill="currentColor"/>
+                          </svg>
+                        </span>
+                        <span class="shoppable-video__icon-pause">
+                          <svg
+                            id="Layer_1"
+                            style="enable-background:new 0 0 512 512;"
+                            version="1.1"
+                            viewBox="0 0 512 512"
+                            xml:space="preserve"
+                            xmlns="http://www.w3.org/2000/svg"
+                            xmlns:xlink="http://www.w3.org/1999/xlink"
+                          >
+                            <g><path d="M224,435.8V76.1c0-6.7-5.4-12.1-12.2-12.1h-71.6c-6.8,0-12.2,5.4-12.2,12.1v359.7c0,6.7,5.4,12.2,12.2,12.2h71.6   C218.6,448,224,442.6,224,435.8z"/><path d="M371.8,64h-71.6c-6.7,0-12.2,5.4-12.2,12.1v359.7c0,6.7,5.4,12.2,12.2,12.2h71.6c6.7,0,12.2-5.4,12.2-12.2V76.1   C384,69.4,378.6,64,371.8,64z"/></g>
+                          </svg>
+                        </span>
+                      </button>
+                    {% endif %}
+                    {% if block.settings.video_hosted %}
+                      {{
+                        block.settings.video_hosted
+                        | video_tag: autoplay: false, loop: true, muted: true, controls: false, image_size: '600x'
+                      }}
+                    {% else %}
+                      {% comment %} {% assign my_counter = forloop.index | modulo: 3 | plus: 1 %} {% endcomment %}
+                      {{ 'product-apparel-3' | placeholder_svg_tag: '' }}
+                    {% endif %}
+                  </div>
+                </video-controls>
+                <button
+                  aria-label="Toggle sound"
+                  class="wt-video__sound-toggle"
+                  data-sound="off"
+                >
+                  {% comment %}
+                    {% render 'icons', id: 'volume' %}
+                    {% render 'icons', id: 'volume-muted' %}
+                  {% endcomment %}
+                  <svg
+                    class="svg-icon svg-icon--volume "
+                    fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 480 480"
+                    style="enable-background:new 0 0 480 480;"
+                    xml:space="preserve"
+                  >
+                             <g>
+                                 <g>
+                                     <path d="M278.944,17.577c-5.568-2.656-12.128-1.952-16.928,1.92L106.368,144.009H32c-17.632,0-32,14.368-32,32v128
+                    c0,17.632,14.368,32,32,32h74.368l155.616,124.512c2.912,2.304,6.464,3.488,10.016,3.488c2.368,0,4.736-0.512,6.944-1.568
+                    c5.536-2.688,9.056-8.288,9.056-14.432v-416C288,25.865,284.48,20.265,278.944,17.577z M96,304.009H32v-128h64V304.009z
+                     M256,414.697l-128-102.4V167.721l128-102.4V414.697z"/>
+                                 </g>
+                             </g>
+                             <g>
+                                 <g>
+                                     <path d="M369.024,126.857c-6.304-6.24-16.416-6.144-22.624,0.128c-6.208,6.304-6.144,16.416,0.128,22.624
+                    c24.16,23.904,37.472,56,37.472,90.4c0,34.4-13.312,66.496-37.472,90.4c-6.304,6.208-6.368,16.32-0.128,22.624
+                    c3.136,3.168,7.264,4.736,11.36,4.736c4.064,0,8.128-1.536,11.264-4.64c30.304-29.92,46.976-70.08,46.976-113.12
+                    C416,196.969,399.328,156.809,369.024,126.857z"/>
+                                 </g>
+                             </g>
+                             <g>
+                                 <g>
+                                     <path d="M414.144,81.769c-6.272-6.208-16.416-6.176-22.624,0.096c-6.208,6.272-6.176,16.416,0.096,22.624
+                    C427.968,140.553,448,188.681,448,240.009s-20.032,99.456-56.384,135.52c-6.272,6.208-6.304,16.352-0.096,22.624
+                    c3.136,3.168,7.232,4.736,11.36,4.736c4.064,0,8.128-1.536,11.264-4.64C456.608,356.137,480,299.945,480,240.009
+                    C480,180.073,456.608,123.881,414.144,81.769z"/>
+                                 </g>
+                             </g>
+                  </svg>
+                  <svg
+                    class="svg-icon svg-icon--volume-muted "
+                    fill="currentColor"
+                    xmlns="http://www.w3.org/2000/svg"
+                    x="0px"
+                    y="0px"
+                    viewBox="0 0 480 480"
+                    style="enable-background:new 0 0 480 480;"
+                    xml:space="preserve"
+                  >
+                             <g>
+                                 <g>
+                                     <path d="M278.9,17.6c-5.6-2.7-12.1-2-16.9,1.9L106.4,144H32c-17.6,0-32,14.4-32,32v128c0,17.6,14.4,32,32,32h74.4L262,460.5
+                    c2.9,2.3,6.5,3.5,10,3.5c2.4,0,4.7-0.5,6.9-1.6c5.5-2.7,9.1-8.3,9.1-14.4V32C288,25.9,284.5,20.3,278.9,17.6z M96,304H32V176h64
+                    V304z M256,414.7L128,312.3V167.7L256,65.3V414.7z"/>
+                                 </g>
+                             </g>
+                             <g>
+                                 <g>
+                                     <path d="M425.2,250l49.4-49.4c5.9-5.9,5.9-15.4,0-21.2c-5.9-5.9-15.4-5.9-21.2,0L404,228.8l-49.4-49.4c-5.9-5.9-15.4-5.9-21.2,0
+                    c-5.9,5.9-5.9,15.4,0,21.2l49.4,49.4l-49.4,49.4c-5.9,5.9-5.9,15.4,0,21.2c5.9,5.9,15.4,5.9,21.2,0l49.4-49.4l49.4,49.4
+                    c5.9,5.9,15.4,5.9,21.2,0c5.9-5.9,5.9-15.4,0-21.2L425.2,250z"/>
+                                 </g>
+                             </g>
+                  </svg>
+                </button>
+              </low-power-video>
+            </div>
+
+            {% render 'shoppable-video-product', block: block, hide_brand: section.settings['hide-brand-name'] %}
+          </div>
+        {% endfor %}
+        {% endfor %}
+      </div>
+
+      <div class="swiper-button-next wt-slider__nav-btn wt-slider__nav-next wt-slider__nav-next--featured 11111">
+        {% comment %} {% render 'icons', id: 'arrow-right' %} {% endcomment %}
+          <svg class="svg-icon svg-icon--arrow-right " aria-hidden="true" id="" focusable="false" role="presentation" xmlns="http://www.w3.org/2000/svg" data-icon-theme="option_1" width="72" height="72" viewBox="0 0 72 72">                    <title></title>                <g id="Arrow_right" data-name="Arrow right" transform="translate(108 583) rotate(180)">                <g id="arr_right" transform="translate(23289 11206)">                    <g id="Group_1136" data-name="Group 1136">                        <rect id="Rectangle_29185" data-name="Rectangle 29185" width="72" height="72" transform="translate(-23253 -10695)" fill="none"></rect>                        <path id="chevron-right" d="M35.628,87.789l.876-.876a1.487,1.487,0,0,0,0-2.1L12.281,60.587,36.5,36.365a1.487,1.487,0,0,0,0-2.1l-.876-.876a1.487,1.487,0,0,0-2.1,0L7.375,59.536a1.487,1.487,0,0,0,0,2.1l26.15,26.15a1.487,1.487,0,0,0,2.1,0Z" transform="translate(-23239.939 -10719.95)"></path>                    </g>                </g>            </g>        </svg>        
+      </div>
+      <div class="swiper-button-prev wt-slider__nav-btn wt-slider__nav-prev wt-slider__nav-prev--featured 22222">
+        {% comment %} {% render 'icons', id: 'arrow-left' %} {% endcomment %}
+        <svg class="svg-icon svg-icon--arrow-left " aria-hidden="true" id="" focusable="false" role="presentation" xmlns="http://www.w3.org/2000/svg" data-icon-theme="option_1" width="72" height="72" viewBox="0 0 72 72">                    <title></title>                <g id="Arrow_left" data-name="Arrow left" transform="translate(-36 -511)">                <g id="arr_left" transform="translate(23289 11206)">                    <g id="Group_11361" data-name="Group 11361">                        <rect id="Rectangle_291" data-name="Rectangle 2918" width="72" height="72" transform="translate(-23253 -10695)" fill="none"></rect>                        <path id="chevron-left" d="M35.628,87.789l.876-.876a1.487,1.487,0,0,0,0-2.1L12.281,60.587,36.5,36.365a1.487,1.487,0,0,0,0-2.1l-.876-.876a1.487,1.487,0,0,0-2.1,0L7.375,59.536a1.487,1.487,0,0,0,0,2.1l26.15,26.15a1.487,1.487,0,0,0,2.1,0Z" transform="translate(-23239.939 -10719.95)"></path>                    </g>                </g>            </g>        </svg>
+      </div>
+      <div class="swiper-scrollbar"></div>
+    </div>
+   <script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("[data-swiper]").forEach(function (swiperEl) {
+
+    const wrapper = swiperEl.querySelector("[data-swiper-container]");
+    const slides  = swiperEl.querySelectorAll("[data-swiper-slide]");
+
+    if (!wrapper || !slides.length) return;
+    
+    /* 🔁 Temporarily add required Swiper classes */
+    swiperEl.classList.add("swiper");
+    wrapper.classList.add("swiper-wrapper");
+
+    slides.forEach(slide => {
+      slide.classList.add("swiper-slide");
+    });
+
+    /* ✅ Initialize Swiper */
+    new Swiper(swiperEl, {
+      slidesPerView: 1.35,
+      spaceBetween: 16,
+      centeredSlides: true,
+      loop: true,
+      speed: 150,
+      autoplay: false,
+      slideToClickedSlide: true,
+      scrollbar: {
+      el: swiperEl.querySelector(".swiper-scrollbar"),
+      draggable: true,      
+      snapOnRelease: true,
+      },
+      navigation: {
+        nextEl: swiperEl.querySelector(".wt-slider__nav-next--featured"),
+        prevEl: swiperEl.querySelector(".wt-slider__nav-prev--featured"),
+      },
+
+      breakpoints: {
+        600: { slidesPerView: 1.75 },
+        900: { slidesPerView: 2.5 },
+        1200: {
+          slidesPerView: 4.5,
+          spaceBetween: 24,
+        },
+      },      
+    });  
+
+  });
+});
+</script>
+
+  </slideshow-section>
+</video-reels>
+
+
+
+{% schema %}
+{
+  "name": "Shoppable video reels",
+  "tag": "section",
+  "class": "spaced-section video-reels-sec",
+  "max_blocks": 16,
+  "settings": [
+    {
+      "type": "textarea",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Shoppable video reels"
+    },
+    {
+      "type": "checkbox",
+      "id": "quick-add-enabled",
+      "label": "Enable quick add button",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "hide-brand-name",
+      "label": "Hide brand name",
+      "default": false
+    },
+    {
+      "type": "checkbox",
+      "id": "video_button",
+      "label": "Show play/pause buttons",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "Colors"
+    },
+    {
+      "type": "color",
+      "id": "color-body-text",
+      "default": "transparent",
+      "label": "Text color"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "default": "transparent",
+      "label": "Background color"
+    },
+    {
+      "type": "color",
+      "id": "product_card_background",
+      "default": "transparent",
+      "label": "Product card background"
+    },
+    {
+      "type": "header",
+      "content": "Section spacing"
+    },
+    {
+      "type": "range",
+      "id": "margin-top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 20,
+      "unit": "px",
+      "label": "Distance from the top"
+    },
+    {
+      "type": "range",
+      "id": "margin-bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "default": 20,
+      "unit": "px",
+      "label": "Distance from the bottom",
+      "info": "Add distance from top and the bottom."
+    },
+    {
+      "type": "range",
+      "id": "mobile-margin-top",
+      "min": 0,
+      "max": 100,
+      "unit": "px",
+      "step": 4,
+      "default": 20,
+      "label": "Mobile top distance"
+    },
+    {
+      "type": "range",
+      "id": "mobile-margin-bottom",
+      "min": 0,
+      "max": 100,
+      "unit": "px",
+      "step": 4,
+      "default": 20,
+      "label": "Mobile bottom distance"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Product",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video_hosted",
+          "label": "A Shopify-hosted video"
+        },
+        {
+          "type": "product",
+          "id": "featured_product",
+          "label": "Product"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Shoppable video reels",
+      "blocks": [
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        },
+        {
+          "type": "product"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  }
+}
+{% endschema %}

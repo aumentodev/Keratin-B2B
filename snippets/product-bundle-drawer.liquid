@@ -1,0 +1,1033 @@
+<!-- Bundle Drawer Component -->
+<div id="bundle-drawer" class="bundle-drawer">
+  <!-- Header -->
+  <div class="bundle-drawer__header bundle-drawer__toggle" aria-label="Toggle bundle drawer">
+    <h3 class="bundle-drawer__title">Your Bundle</h3>
+    <span class="bundle-drawer__toggle-icon mobile-only">
+      {% render 'icons', id: 'arrow-down' %}
+    </span>
+  </div>
+
+    <!-- Bundle Items -->
+    <div class="bundle-drawer__body">
+      <div id="bundle-items" class="bundle-drawer__items">
+        <!-- Empty state -->
+        <div id="bundle-empty-state" class="bundle-drawer__empty">
+          <div class="bundle-drawer__empty-icon">
+            {% render 'icons', id: 'bag' %}
+          </div>
+          <p class="bundle-drawer__empty-text">Your bundle is empty</p>
+          <p class="bundle-drawer__empty-subtext">Add products to create your bundle</p>
+        </div>
+      </div>
+
+      <!-- Bundle Summary -->
+      <div id="bundle-summary" class="bundle-drawer__summary" style="display: none;">
+        <div class="bundle-drawer__summary-row">
+          <span class="bundle-drawer__summary-label">Subtotal (<span id="bundle-count">0</span> items):</span>
+          <span id="bundle-subtotal" class="bundle-drawer__summary-price">{{ 0 | money }}</span>
+        </div>
+        
+        <!-- Add discount info here if needed -->
+        <div class="bundle-drawer__discount-info">
+          <small class="bundle-drawer__discount-text">Bundle discounts will be applied in cart</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="bundle-drawer__footer">
+      <form id="bundle-add-to-cart-form" action="/cart/add" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="items" id="bundle-cart-items" value="">
+        <button type="submit" id="bundle-add-to-cart" class="btn btn--primary btn--full-width" disabled>
+          Add Bundle to Cart
+        </button>
+      </form>
+      <button class="bundle-drawer__continue-shopping btn btn--secondary btn--full-width hidden">
+        ↑ Back to Products
+      </button>
+    </div>
+</div>
+
+<!-- Bundle Item Template (hidden) -->
+<template id="bundle-item-template">
+  <div class="bundle-drawer__item" data-product-id="" data-variant-id="" data-collection-handle="">
+    <div class="bundle-drawer__item-image">
+      <img src="" alt="" loading="lazy">
+    </div>
+    <div class="bundle-drawer__item-details">
+      <h4 class="bundle-drawer__item-title"></h4>
+      <div class="bundle-drawer__item-price"></div>
+      <div class="bundle-drawer__item-collection"></div>
+    </div>
+    <button class="bundle-drawer__item-remove" aria-label="Remove from bundle">
+      {% render 'icons', id: 'close' %}
+    </button>
+  </div>
+</template>
+
+<style>
+/* Bundle Drawer Styles */
+.bundle-drawer {
+  width: 100%;
+  background: var(--color-background, #ffffff);
+  border: 1px solid var(--color-border, #e0e0e0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.bundle-drawer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-border, #e0e0e0);
+  background: var(--color-background, #ffffff);
+  border-radius: 8px 8px 0 0;
+}
+
+.bundle-drawer__title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.bundle-drawer__close {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bundle-drawer__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  min-height: 0; /* Allow flexbox to shrink */
+}
+
+.bundle-drawer__empty {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.bundle-drawer__empty-icon {
+  margin-bottom: 1rem;
+  opacity: 0.5;
+}
+
+.bundle-drawer__empty-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.bundle-drawer__empty-text {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+  color: #333333;
+}
+
+.bundle-drawer__empty-subtext {
+  margin: 0;
+  color: var(--color-foreground-75, #666666);
+  font-size: 0.875rem;
+}
+
+.bundle-drawer__item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-border, #e0e0e0);
+}
+
+.bundle-drawer__item:last-child {
+  border-bottom: none;
+}
+
+.bundle-drawer__item-image {
+  width: 60px;
+  height: 60px;
+  flex-shrink: 0;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--color-background-2, #f5f5f5);
+}
+
+.bundle-drawer__item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bundle-drawer__item-details {
+  flex: 1;
+}
+
+.bundle-drawer__item-title {
+  margin: 0 0 0.25rem 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+@media screen and (max-width: 1000px) {
+  .bundle-drawer__item-title {
+    font-size: 0.875rem;
+  }
+}
+
+.bundle-drawer__item-price {
+  font-size: 0.875rem;
+  color: var(--color-foreground-75, #666666);
+  margin-bottom: 0.5rem;
+}
+
+.bundle-drawer__item-remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-foreground-75, #666666);
+  transition: color 0.2s ease;
+}
+
+.bundle-drawer__item-remove:hover {
+  color: var(--color-error, #d32f2f);
+}
+
+.bundle-drawer__item-remove svg {
+  width: 16px;
+  height: 16px;
+}
+
+.bundle-drawer__summary {
+  border-top: 1px solid var(--color-border, #e0e0e0);
+  padding: 1rem 0;
+  margin-top: 1rem;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.bundle-drawer__summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.bundle-drawer__summary-label {
+  font-weight: 500;
+}
+
+.bundle-drawer__summary-price {
+  font-weight: 600;
+  font-size: 1.125rem;
+}
+
+.bundle-drawer__discount-info {
+  margin-top: 0.5rem;
+}
+
+.bundle-drawer__discount-text {
+  color: var(--color-foreground-75, #666666);
+  font-size: 0.75rem;
+  font-style: italic;
+}
+
+.bundle-drawer__footer {
+  padding: 1rem;
+  border-top: 1px solid var(--color-border, #e0e0e0);
+  background: var(--color-background, #ffffff);
+  border-radius: 0 0 8px 8px;
+}
+
+.bundle-drawer__footer .btn {
+  margin-bottom: 0.5rem;
+}
+
+.bundle-drawer__footer .btn:last-child {
+  margin-bottom: 0;
+}
+
+.btn--full-width {
+  width: 100%;
+}
+
+/* Mobile responsiveness - handled by external CSS */
+
+@media screen and (min-width: 769px) {
+  .mobile-only {
+    display: none;
+  }
+
+}
+
+/* Loading state */
+.bundle-drawer__loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+/* Animation utilities */
+.bundle-drawer__item-entering {
+  animation: bundleItemEnter 0.3s ease;
+}
+
+.bundle-drawer__item-leaving {
+  animation: bundleItemLeave 0.3s ease;
+}
+
+
+
+/* Bundle button styling for quickbuy modal */
+.bundle-cart-btn {
+  background-color: #000 !important;
+  color: white !important;
+  border: none !important;
+  transition: all 0.2s ease;
+}
+
+.bundle-cart-btn:hover {
+  transform: translateY(-2px);
+}
+
+.bundle-cart-btn:disabled {
+  background-color: #ccc !important;
+  color: #666 !important;
+  cursor: not-allowed !important;
+}
+
+/* Hide bundle buttons by default in quickbuy */
+.quickbuy-content .bundle-cart-btn {
+  display: none !important;
+}
+
+/* Show bundle buttons when in bundle context */
+.quickbuy-content[data-bundle-context="true"] .bundle-cart-btn {
+  display: block !important;
+}
+
+.quickbuy-content[data-bundle-context="true"] .default-cart-btn {
+  display: none !important;
+}
+
+@keyframes bundleItemEnter {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bundleItemLeave {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+}
+</style>
+
+<script>
+// Ensure Shopify money formatting is available
+window.Shopify = window.Shopify || {};
+
+// Add dispatchCustomEvent function if not already available (from app.js)
+if (!window.dispatchCustomEvent) {
+  window.dispatchCustomEvent = function dispatchCustomEvent(eventName) {
+    var data = arguments.length > 1 && arguments[1] !== undefined ? arguments[1] : {};
+    var detail = {
+      detail: data
+    };
+    var event = new CustomEvent(eventName, data ? detail : null);
+    document.dispatchEvent(event);
+  };
+}
+
+if (!window.Shopify.formatMoney) {
+  window.Shopify.formatMoney = function(cents, format) {
+    if (typeof cents === 'string') {
+      cents = cents.replace('.', '');
+    }
+    let value = '';
+    const placeholderRegex = /\{\{\s*(\w+)\s*\}\}/;
+    const formatString = (format || '{{ amount }}');
+    
+    function formatWithDelimiters(number, precision, thousands, decimal) {
+      precision = precision || 2;
+      thousands = thousands || ',';
+      decimal = decimal || '.';
+      
+      if (isNaN(number) || number == null) {
+        return 0;
+      }
+      
+      number = (number / 100.0).toFixed(precision);
+      
+      const parts = number.split('.');
+      const dollarsAmount = parts[0].replace(/(\d)(?=(\d\d\d)+(?!\d))/g, '$1' + thousands);
+      const centsAmount = parts[1] ? (decimal + parts[1]) : '';
+      
+      return dollarsAmount + centsAmount;
+    }
+    
+    switch (formatString.match(placeholderRegex)[1]) {
+      case 'amount':
+        value = formatWithDelimiters(cents, 2);
+        break;
+      case 'amount_no_decimals':
+        value = formatWithDelimiters(cents, 0);
+        break;
+      case 'amount_with_comma_separator':
+        value = formatWithDelimiters(cents, 2, '.', ',');
+        break;
+      case 'amount_no_decimals_with_comma_separator':
+        value = formatWithDelimiters(cents, 0, '.', ',');
+        break;
+    }
+    
+    return formatString.replace(placeholderRegex, value);
+  };
+}
+
+// Set up money format from Shopify settings
+{% if shop.money_format %}
+window.Shopify.money_format = '{{ shop.money_format }}';
+{% endif %}
+
+class BundleManager {
+  constructor() {
+    this.bundleItems = [];
+    this.drawer = document.getElementById('bundle-drawer');
+    this.bundleItemsContainer = document.getElementById('bundle-items');
+    this.bundleEmptyState = document.getElementById('bundle-empty-state');
+    this.bundleSummary = document.getElementById('bundle-summary');
+    this.bundleCount = document.getElementById('bundle-count');
+    this.bundleSubtotal = document.getElementById('bundle-subtotal');
+    this.bundleCartItems = document.getElementById('bundle-cart-items');
+    this.addToCartBtn = document.getElementById('bundle-add-to-cart');
+    this.itemTemplate = document.getElementById('bundle-item-template');
+    
+    // Generate unique storage key based on section heading
+    this.storageKey = this.generateStorageKey();
+    
+    this.init();
+  }
+
+  init() {
+    // Bind event listeners
+    this.bindEvents();
+    
+    // Load saved bundle from localStorage
+    this.loadBundle();
+    
+    // Update UI
+    this.updateUI();
+    
+    // Set up mobile toggle
+    this.setupMobileToggle();
+    
+    // Update button states based on existing bundle items
+    this.updateButtonStates();
+  }
+
+  bindEvents() {
+    // Add to bundle buttons
+    document.addEventListener('click', (e) => {
+      if (e.target.classList.contains('bundle-add-btn')) {
+        e.preventDefault();
+        this.addToBundle(e.target);
+      }
+    });
+
+    // Continue shopping button (optional - can scroll to top or do nothing)
+    document.addEventListener('click', (e) => {
+      if (e.target.classList.contains('bundle-drawer__continue-shopping')) {
+        // Scroll to top of products section
+        const productsSection = document.querySelector('.product-grid');
+        if (productsSection) {
+          productsSection.scrollIntoView({ behavior: 'smooth' });
+        }
+      }
+    });
+
+    // Remove items
+    this.bundleItemsContainer.addEventListener('click', (e) => {
+      if (e.target.closest('.bundle-drawer__item-remove')) {
+        const item = e.target.closest('.bundle-drawer__item');
+        const productId = item.dataset.productId;
+        const variantId = item.dataset.variantId;
+        this.removeFromBundle(productId, variantId);
+      }
+    });
+
+    // Add to cart form
+    document.getElementById('bundle-add-to-cart-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      this.addBundleToCart();
+    });
+  }
+
+  addToBundle(button) {
+    console.log('@@@ attempting addToBundle', button);
+    
+    // Get the selected variant data
+    const productData = {
+      id: button.dataset.productId,
+      variantId: button.dataset.variantId,
+      title: button.dataset.productTitle,
+      price: parseInt(button.dataset.productPrice),
+      formattedPrice: this.formatMoney(parseInt(button.dataset.productPrice)),
+      image: button.dataset.productImage,
+      quantity: 1, // Default quantity
+      collectionHandle: this.getCurrentCollectionHandle(button) // Track which collection this product belongs to
+    };
+
+    // Check if item already exists (prevent duplicates - only one of each product allowed)
+    const existingIndex = this.bundleItems.findIndex(
+      item => item.id === productData.id && item.variantId === productData.variantId
+    );
+
+    if (existingIndex === -1) {
+      this.bundleItems.push(productData);
+      this.saveBundle();
+      this.updateUI();
+      
+      // Show success feedback
+      this.showNotification(`${productData.title} added to bundle`);
+      
+      // Auto-expand on mobile when item is added
+      this.checkAutoExpand();
+      
+      // Update button state to show it's been added
+      button.textContent = 'Added to Bundle';
+      button.disabled = true;
+      button.style.backgroundColor = '#22C259';
+      
+      // Trigger bundle update event for tab manager
+      document.dispatchEvent(new CustomEvent('bundle:updated', { bubbles: true }));
+      
+      // Check for auto-advance
+      if (window.bundleTabManager) {
+        window.bundleTabManager.autoAdvance();
+      }
+    } else {
+      // Product already exists in bundle - show notification instead of adding duplicate
+      this.showNotification(`${productData.title} is already in your bundle`);
+    }
+  }
+
+  removeFromBundle(productId, variantId) {
+    const index = this.bundleItems.findIndex(
+      item => item.id === productId && item.variantId === variantId
+    );
+    
+    if (index > -1) {
+      const removedItem = this.bundleItems.splice(index, 1)[0];
+      this.saveBundle();
+      this.updateUI();
+      this.showNotification(`${removedItem.title} removed from bundle`);
+      
+      // Reset the corresponding bundle button
+      this.resetBundleButton(productId, variantId);
+      
+      // Trigger bundle update event for tab manager
+      document.dispatchEvent(new CustomEvent('bundle:updated', { bubbles: true }));
+    }
+  }
+
+  resetBundleButton(productId, variantId) {
+    // Find the bundle button for this product and reset its state
+    const bundleBtn = document.querySelector(`.bundle-add-btn[data-product-id="${productId}"][data-variant-id="${variantId}"]`);
+    if (bundleBtn) {
+      bundleBtn.textContent = bundleBtn.dataset.hasVariants === 'true' ? 'Select Size to Add' : 'Add to Bundle';
+      bundleBtn.disabled = bundleBtn.dataset.hasVariants === 'true';
+      bundleBtn.style.backgroundColor = '';
+    }
+  }
+
+  getCurrentCollectionHandle(button) {
+    // Find the current active tab to get the collection handle
+    const activeTab = document.querySelector('.bundle-tab.active');
+    if (activeTab) {
+      return activeTab.dataset.collection;
+    }
+    
+    // Fallback: try to find the collection from the product card context
+    const productCard = button.closest('product-card');
+    if (productCard) {
+      const tabContent = productCard.closest('.bundle-tab-content');
+      if (tabContent) {
+        return tabContent.dataset.collection;
+      }
+    }
+    
+    return '';
+  }
+
+  updateButtonStates() {
+    // Update all bundle buttons based on current bundle items
+    this.bundleItems.forEach(item => {
+      const bundleBtn = document.querySelector(`.bundle-add-btn[data-product-id="${item.id}"][data-variant-id="${item.variantId}"]`);
+      if (bundleBtn) {
+        bundleBtn.textContent = 'Added to Bundle';
+        bundleBtn.disabled = true;
+        bundleBtn.style.backgroundColor = '#22C259';
+      }
+    });
+  }
+
+  updateUI() {
+    // Clear items container
+    while (this.bundleItemsContainer.children.length > 1) {
+      this.bundleItemsContainer.removeChild(this.bundleItemsContainer.lastChild);
+    }
+
+    if (this.bundleItems.length === 0) {
+      // Show empty state
+      this.bundleEmptyState.style.display = 'block';
+      this.bundleSummary.style.display = 'none';
+      this.addToCartBtn.disabled = true;
+      
+      // Add empty class for mobile visibility
+      this.drawer.classList.add('empty');
+    } else {
+      // Hide empty state
+      this.bundleEmptyState.style.display = 'none';
+      this.bundleSummary.style.display = 'block';
+      this.addToCartBtn.disabled = false;
+      
+      // Remove empty class for mobile visibility
+      this.drawer.classList.remove('empty');
+
+      // Add items
+      this.bundleItems.forEach((item) => {
+        this.addItemToUI(item);
+      });
+
+      // Update summary
+      this.updateSummary();
+      
+      // Check auto-expand on mobile
+      this.checkAutoExpand();
+    }
+  }
+
+  addItemToUI(item) {
+    const template = this.itemTemplate.content.cloneNode(true);
+    const itemElement = template.querySelector('.bundle-drawer__item');
+    
+    itemElement.dataset.productId = item.id;
+    itemElement.dataset.variantId = item.variantId;
+    itemElement.dataset.collectionHandle = item.collectionHandle;
+    
+    const image = template.querySelector('.bundle-drawer__item-image img');
+    const title = template.querySelector('.bundle-drawer__item-title');
+    const price = template.querySelector('.bundle-drawer__item-price');
+    const collection = template.querySelector('.bundle-drawer__item-collection');
+    
+    if (item.image) {
+      image.src = item.image;
+      image.alt = item.title;
+    } else {
+      image.style.display = 'none';
+    }
+    
+    title.textContent = item.title;
+    
+    // Use formatted price (always quantity 1 since no duplicates allowed)
+    // Strip any HTML markup from the price
+    if (item.formattedPrice) {
+      // Create a temporary element to strip HTML tags
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = item.formattedPrice;
+      price.textContent = tempDiv.textContent || tempDiv.innerText || item.formattedPrice;
+    } else {
+      price.textContent = this.formatMoney(item.price);
+    }
+    
+    // Add collection name if available
+    if (item.collectionHandle && collection) {
+      const collectionTab = document.querySelector(`.bundle-tab[data-collection="${item.collectionHandle}"]`);
+      if (collectionTab) {
+        collection.textContent = collectionTab.querySelector('.bundle-tab__title').textContent;
+      }
+    }
+    
+    // Add animation class
+    itemElement.classList.add('bundle-drawer__item-entering');
+    
+    this.bundleItemsContainer.appendChild(template);
+  }
+
+  updateSummary() {
+    // Since only one of each product is allowed, total items = bundle length
+    const totalItems = this.bundleItems.length;
+    const subtotal = this.bundleItems.reduce((sum, item) => sum + item.price, 0);
+    
+    this.bundleCount.textContent = totalItems;
+    
+    // Format the subtotal and ensure it's clean text without HTML markup
+    const formattedSubtotal = this.formatMoney(subtotal);
+    if (formattedSubtotal && formattedSubtotal.includes('<')) {
+      // Create a temporary element to strip HTML tags
+      const tempDiv = document.createElement('div');
+      tempDiv.innerHTML = formattedSubtotal;
+      this.bundleSubtotal.textContent = tempDiv.textContent || tempDiv.innerText || formattedSubtotal;
+    } else {
+      this.bundleSubtotal.textContent = formattedSubtotal;
+    }
+    
+    // Update cart items input (quantity always 1 for each item)
+    const cartItems = this.bundleItems.map(item => ({
+      id: item.variantId,
+      quantity: 1
+    }));
+    this.bundleCartItems.value = JSON.stringify(cartItems);
+  }
+
+  async addBundleToCart() {
+    if (this.bundleItems.length === 0) return;
+
+    this.addToCartBtn.disabled = true;
+    this.addToCartBtn.textContent = 'Adding to Cart...';
+
+    try {
+      const items = this.bundleItems.map(item => ({
+        id: item.variantId,
+        quantity: 1 // Always 1 since no duplicates allowed
+      }));
+
+      // Get cart sections to render (similar to product-form.js)
+      const cart = document.querySelector("cart-drawer");
+      const sections = cart ? cart.getSectionsToRender().map((section) => section.id) : [];
+      
+      // Create form data with sections for cart refresh
+      const formData = new FormData();
+      formData.append("sections", sections);
+      formData.append("sections_url", window.location.pathname);
+      
+      // Add items to form data
+      items.forEach(item => {
+        formData.append("items[][id]", item.id);
+        formData.append("items[][quantity]", item.quantity);
+      });
+
+      const config = {
+        method: 'POST',
+        headers: {
+          'X-Requested-With': 'XMLHttpRequest'
+        },
+        body: formData
+      };
+
+      const response = await fetch('/cart/add.js', config);
+      const responseData = await response.json();
+
+      if (response.ok && !responseData.status) {
+        // Clear bundle
+        this.clearBundle();
+        
+        // Show success message
+        this.showNotification('Bundle added to cart successfully!');
+        
+        // Publish cart update event (same as product-form.js)
+        if (window.publish && window.PUB_SUB_EVENTS) {
+          window.publish(window.PUB_SUB_EVENTS.cartUpdate, {
+            source: "bundle-form",
+            productVariantId: items[0]?.id,
+            cartData: responseData,
+          });
+        }
+        
+        // Use the same pattern as product-form.js to refresh cart and open drawer
+        this.refreshCartAndOpenDrawer(responseData);
+      } else {
+        // Handle errors similar to product-form.js
+        const errorMessage = responseData.description || responseData.message || 'Failed to add bundle to cart';
+        this.showNotification(errorMessage);
+        
+        // Publish cart error event if available
+        if (window.publish && window.PUB_SUB_EVENTS) {
+          window.publish(window.PUB_SUB_EVENTS.cartError, {
+            source: "bundle-form",
+            productVariantId: items[0]?.id,
+            errors: responseData.errors || responseData.description,
+            message: responseData.message,
+          });
+        }
+      }
+    } catch (error) {
+      console.error('Error adding bundle to cart:', error);
+      this.showNotification('Error adding bundle to cart. Please try again.');
+    } finally {
+      this.addToCartBtn.disabled = false;
+      this.addToCartBtn.textContent = 'Add Bundle to Cart';
+    }
+  }
+
+  // Helper method to refresh cart and open drawer using theme's pattern
+  refreshCartAndOpenDrawer(cartData) {
+    const cart = document.querySelector("cart-drawer");
+    const isCartPage = document.body.classList.contains("template-cart");
+    
+    if (cart) {
+      // Use the same pattern as product-form.js
+      if (isCartPage) {
+        // If on cart page, close any overlays
+        const overlay = document.querySelector(".wt__quick-buy--page-overlay");
+        if (overlay) {
+          overlay.classList.remove("wt__quick-buy--page-overlay--open");
+        }
+        document.body.classList.remove("quick-buy-page-overlay");
+      } else {
+        // Render cart contents and open drawer
+        cart.renderContents(cartData, true);
+        return;
+      }
+    }
+    
+    // Fallback: redirect to cart page
+    window.location = window.routes.cart_url;
+  }
+
+  setupMobileToggle() {
+    const toggleHeader = this.drawer.querySelector('.bundle-drawer__header.bundle-drawer__toggle');
+    if (toggleHeader) {
+      toggleHeader.addEventListener('click', (e) => {
+        console.log('@@@ toggleHeader', toggleHeader);
+        e.preventDefault();
+        // Only toggle on mobile
+        if (window.innerWidth <= 768) {
+          this.drawer.classList.toggle('expanded');
+        }
+      });
+    }
+    
+    // Auto-expand when items are added on mobile
+    this.checkAutoExpand();
+    
+    // Handle window resize
+    window.addEventListener('resize', () => {
+      this.checkAutoExpand();
+    });
+  }
+  
+  checkAutoExpand() {
+    if (window.innerWidth <= 768) {
+      if (this.bundleItems.length > 0) {
+        // Auto-expand on mobile when bundle has items
+        this.drawer.classList.add('expanded');
+      } else {
+        // Collapse on mobile when bundle is empty
+        this.drawer.classList.remove('expanded');
+      }
+    }
+  }
+
+  generateStorageKey() {
+    // First try to get heading from data attribute
+    const bundleDrawer = this.drawer.closest('.product-bundle-drawer');
+    if (bundleDrawer && bundleDrawer.dataset.sectionHeading) {
+      const heading = bundleDrawer.dataset.sectionHeading.trim();
+      if (heading) {
+        // Create a safe key from the heading
+        const safeHeading = heading.toLowerCase()
+          .replace(/[^a-z0-9\s]/g, '') // Remove special characters
+          .replace(/\s+/g, '_') // Replace spaces with underscores
+          .substring(0, 30); // Limit length
+        return `eryxy_bundle_${safeHeading}`;
+      }
+    }
+    
+    // Try to find the section heading from the bundle builder container
+    const bundleContainer = this.drawer.closest('.bundle-builder-container');
+    if (bundleContainer) {
+      const sectionHeader = bundleContainer.querySelector('.headline');
+      if (sectionHeader) {
+        const heading = sectionHeader.textContent.trim();
+        if (heading) {
+          // Create a safe key from the heading
+          const safeHeading = heading.toLowerCase()
+            .replace(/[^a-z0-9\s]/g, '') // Remove special characters
+            .replace(/\s+/g, '_') // Replace spaces with underscores
+            .substring(0, 30); // Limit length
+          return `eryxy_bundle_${safeHeading}`;
+        }
+      }
+    }
+    
+    // Fallback: use a timestamp-based key if no heading found
+    const timestamp = Date.now();
+    return `eryxy_bundle_${timestamp}`;
+  }
+
+  saveBundle() {
+    localStorage.setItem(this.storageKey, JSON.stringify(this.bundleItems));
+  }
+
+  loadBundle() {
+    try {
+      const savedBundle = localStorage.getItem(this.storageKey);
+      if (savedBundle) {
+        this.bundleItems = JSON.parse(savedBundle);
+        
+        // Remove quantity properties since only one of each product is allowed
+        this.bundleItems.forEach(item => {
+          delete item.quantity;
+          
+          // Clean up formatted price if it contains HTML markup
+          if (item.formattedPrice && item.formattedPrice.includes('<')) {
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = item.formattedPrice;
+            item.formattedPrice = tempDiv.textContent || tempDiv.innerText || this.formatMoney(item.price);
+          }
+        });
+        
+        // Remove any duplicate items (in case old data has duplicates)
+        this.bundleItems = this.bundleItems.filter((item, index, self) => 
+          index === self.findIndex(i => i.id === item.id && i.variantId === item.variantId)
+        );
+      }
+    } catch (error) {
+      console.error('Error loading bundle from localStorage:', error);
+      this.bundleItems = [];
+    }
+  }
+
+  clearBundle() {
+    this.bundleItems = [];
+    this.saveBundle();
+    this.updateUI();
+    
+    // Reset all bundle buttons
+    document.querySelectorAll('.bundle-add-btn').forEach(btn => {
+      btn.textContent = btn.dataset.hasVariants === 'true' ? 'Select Size to Add' : 'Add to Bundle';
+      btn.disabled = btn.dataset.hasVariants === 'true';
+      btn.style.backgroundColor = '';
+    });
+    
+    // Trigger bundle update event
+    document.dispatchEvent(new CustomEvent('bundle:updated', { bubbles: true }));
+  }
+
+  // Test function to manually trigger notifications
+  testNotification(message = 'Test notification') {
+    this.showNotification(message);
+  }
+
+  formatMoney(cents) {
+    // Use Shopify's money formatting with the shop's format
+    if (window.Shopify && window.Shopify.formatMoney && window.Shopify.money_format) {
+      return window.Shopify.formatMoney(cents, window.Shopify.money_format);
+    }
+    
+    // Fallback to basic Shopify formatting
+    if (window.Shopify && window.Shopify.formatMoney) {
+      return window.Shopify.formatMoney(cents);
+    }
+    
+    // Fallback to theme money formatting if available
+    if (window.theme && window.theme.settings && window.theme.settings.moneyFormat) {
+      return window.theme.settings.moneyFormat.replace(/\{\{\s*(\w+)\s*\}\}/, (cents / 100).toFixed(2));
+    }
+    
+    // Last resort fallback
+    const dollars = (cents / 100).toFixed(2);
+    return `$${dollars}`; // Use $ symbol as default
+  }
+
+  showNotification(message) {
+    // Use the theme's built-in notification system
+    console.log('Bundle notification:', message);
+    
+    // Check if the AddedNotification template exists
+    const notificationTemplate = document.getElementById('AddedNotification');
+    if (notificationTemplate) {
+      // Create a notification using the theme's template
+      const notification = notificationTemplate.content.firstElementChild.cloneNode(true);
+      
+      // Set the message as the product title
+      notification.dataset.productTitle = message;
+      
+      // For bundle-specific notifications, we might want to customize the message text
+      if (message === 'Bundle added to cart successfully!') {
+        const messageText = notification.querySelector('.added-notification__message-text');
+        if (messageText) {
+          // Replace the default message with our bundle-specific one
+          // Keep any links that might be in the original message
+          const cartLinks = messageText.querySelectorAll('a[href$="/cart"]');
+          messageText.innerHTML = 'Your bundle has been added to cart. ';
+          
+          // Re-add cart links if they existed
+          if (cartLinks.length > 0) {
+            const link = cartLinks[0].cloneNode(true);
+            messageText.appendChild(link);
+          }
+        }
+      }
+      
+      // Find the appropriate container for the notification
+      let notificationContainer = document.querySelector('.pageheader--sticky');
+      if (!notificationContainer) {
+        notificationContainer = document.querySelector('body');
+      }
+      
+      // Add the notification to the DOM
+      notificationContainer.appendChild(notification);
+    } else {
+      // Fallback to the custom notification if the template doesn't exist
+      const toast = document.createElement('div');
+      toast.className = 'bundle-notification';
+      toast.textContent = message;
+      toast.style.cssText = `
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: #000000;
+        color: #fff;
+        padding: 12px 20px;
+        border-radius: 0px;
+        z-index: 10000;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+      `;
+      
+      document.body.appendChild(toast);
+      
+      // Trigger animation
+      setTimeout(() => toast.style.opacity = '1', 10);
+      
+      // Remove after delay
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        setTimeout(() => document.body.removeChild(toast), 300);
+      }, 3000);
+    }
+  }
+}
+
+// Initialize when DOM is ready
+document.addEventListener('DOMContentLoaded', () => {
+  // Initialize bundle manager and expose it globally
+  window.bundleManager = new BundleManager();
+});
+</script> 

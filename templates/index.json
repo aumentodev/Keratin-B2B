@@ -1,0 +1,1687 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "ss_hero_26_HxDJEa": {
+      "type": "ss-hero-26",
+      "blocks": {
+        "heading_6GFG6y": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>THE NEXT GENERATION IN HAIR REPAIR IS HERE</p>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 36,
+            "heading_size_mobile": 32,
+            "heading_height": 100,
+            "heading_mt": 6,
+            "heading_mt_mobile": 6,
+            "heading_color": "#ffffff"
+          }
+        },
+        "text_NrR8bP": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get professional grade results with our advanced, science backed formulas - trusted by top stylists.</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 14,
+            "text_size_mobile": 13,
+            "text_height": 150,
+            "text_mt": 0,
+            "text_mt_mobile": 0,
+            "text_color": "#ffffff"
+          }
+        },
+        "button_9dYaya": {
+          "type": "button",
+          "settings": {
+            "button": "Shop Now",
+            "button_url": "shopify://products/formula-five",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 14,
+            "button_size_mobile": 14,
+            "button_height": 100,
+            "button_padding_vertical": 20,
+            "button_padding_vertical_mobile": 18,
+            "button_padding_horizontal": 90,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 16,
+            "button_border_thickness": 1,
+            "button_mt": 20,
+            "button_mt_mobile": 20,
+            "button_style": "non_outline_arrow",
+            "button_color": "#121212",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#ffffff",
+            "button_bg_hover_color": "#121212",
+            "button_border_color": "#121212",
+            "button_border_hover_color": "#121212"
+          }
+        },
+        "reference_V7VMbC": {
+          "type": "reference",
+          "settings": {
+            "title": "Apply for a Pro Account Now",
+            "text": "Sign Up Here",
+            "url": "shopify://pages/open-a-pro-account"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6GFG6y",
+        "text_NrR8bP",
+        "button_9dYaya",
+        "reference_V7VMbC"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media (min-width: 768px) {* {display: none; }}"
+      ],
+      "settings": {
+        "layout_height": "fixed_height",
+        "layout_fixed_height": 600,
+        "layout_fixed_height_mobile": 870,
+        "main_width": 70,
+        "content_align": "left",
+        "content_align_mobile": "left",
+        "content_vertical_align": "center",
+        "layout_bg_type": "image",
+        "bg_image": "shopify://shop_images/untitled_design.jpg",
+        "bg_video_url": "",
+        "image_overlay": 0.2,
+        "count_down_top_padding": 36,
+        "count_down_bottom_padding": 36,
+        "moblie_count_down_top_padding": 36,
+        "moblie_count_down_bottom_padding": 36,
+        "enable_countdown_timer": false,
+        "countdown_heading": "",
+        "countdown_heading_color": "",
+        "text_style": "body",
+        "countdown_date": "2025-12-31 23:59:59",
+        "countdown_timer_bg_color": "",
+        "countdown_timer_text_color": "",
+        "reference_block_width": 290,
+        "reference_block_padding_horizontal": 10,
+        "reference_block_padding_horizontal_mobile": 20,
+        "reference_block_padding_vertical": 10,
+        "reference_block_padding_vertical_mobile": 20,
+        "reference_block_radius": 16,
+        "reference_block_border_thickness": 0,
+        "reference_align": "center",
+        "reference_align_mobile": "center",
+        "autoplay": true,
+        "autoplay_delay": 5,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 16,
+        "title_size_mobile": 16,
+        "title_height": 130,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 14,
+        "text_size_mobile": 13,
+        "text_height": 150,
+        "text_mt": 6,
+        "text_mt_mobile": 6,
+        "dots_size": 10,
+        "dots_size_mobile": 10,
+        "dots_show_desktop": false,
+        "dots_show_mobile": false,
+        "title_color": "#121212",
+        "text_color": "#121212",
+        "reference_block_bg_color": "#ffffff",
+        "reference_block_border_color": "#121212",
+        "dots_color": "#121212",
+        "image_overlay_color": "#121212",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 800,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": false
+      }
+    },
+    "ss_hero_26_yzqciD": {
+      "type": "ss-hero-26",
+      "blocks": {
+        "early_access_text_93nUjA": {
+          "type": "early_access_text",
+          "disabled": true,
+          "settings": {
+            "early_access_title": "<p>PRO BLACK FRIDAY</p>",
+            "early_access_subheading": "20% OFF EVERYTHING + FREE GIFTS"
+          }
+        },
+        "heading_WhcKaA": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><strong>THE NEXT GENERATION IN HAIR REPAIR IS HERE</strong></p>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 36,
+            "heading_size_mobile": 32,
+            "heading_height": 100,
+            "heading_mt": 6,
+            "heading_mt_mobile": 6,
+            "heading_color": "#ffffff"
+          }
+        },
+        "text_c6b6Xt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get professional grade results with our advanced, science backed formulas - trusted by top stylists.</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 14,
+            "text_size_mobile": 12,
+            "text_height": 150,
+            "text_mt": 0,
+            "text_mt_mobile": 0,
+            "text_color": "#ffffff"
+          }
+        },
+        "button_BcY9NM": {
+          "type": "button",
+          "settings": {
+            "button": "Shop now",
+            "button_url": "shopify://collections/all",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 14,
+            "button_size_mobile": 14,
+            "button_height": 100,
+            "button_padding_vertical": 20,
+            "button_padding_vertical_mobile": 18,
+            "button_padding_horizontal": 90,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 16,
+            "button_border_thickness": 1,
+            "button_mt": 20,
+            "button_mt_mobile": 20,
+            "button_style": "non_outline_arrow",
+            "button_color": "#121212",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#ffffff",
+            "button_bg_hover_color": "#121212",
+            "button_border_color": "#121212",
+            "button_border_hover_color": "#121212"
+          }
+        },
+        "reference_PN6P3f": {
+          "type": "reference",
+          "settings": {
+            "title": "Not Registered? Apply Now",
+            "text": "Express approvals",
+            "url": "https://form.typeform.com/to/YpWaSnxL"
+          }
+        }
+      },
+      "block_order": [
+        "early_access_text_93nUjA",
+        "heading_WhcKaA",
+        "text_c6b6Xt",
+        "button_BcY9NM",
+        "reference_PN6P3f"
+      ],
+      "custom_css": [
+        "@media (max-width: 988px) {* {display: none; }}"
+      ],
+      "settings": {
+        "layout_height": "fixed_height",
+        "layout_fixed_height": 700,
+        "layout_fixed_height_mobile": 600,
+        "main_width": 70,
+        "content_align": "left",
+        "content_align_mobile": "left",
+        "content_vertical_align": "end",
+        "layout_bg_type": "image",
+        "bg_image": "shopify://shop_images/EMI01731_1229b257-efd1-4c88-bbf5-7b09880df366.jpg",
+        "bg_video_url": "",
+        "image_overlay": 0.1,
+        "count_down_top_padding": 20,
+        "count_down_bottom_padding": 40,
+        "moblie_count_down_top_padding": 36,
+        "moblie_count_down_bottom_padding": 36,
+        "enable_countdown_timer": false,
+        "countdown_heading": "20% off all retail using code LOVE20",
+        "countdown_heading_color": "#000000",
+        "text_style": "uppercase",
+        "countdown_date": "2026-02-14T11:59:59",
+        "countdown_timer_bg_color": "#ffffff",
+        "countdown_timer_text_color": "#000000",
+        "reference_block_width": 290,
+        "reference_block_padding_horizontal": 10,
+        "reference_block_padding_horizontal_mobile": 20,
+        "reference_block_padding_vertical": 10,
+        "reference_block_padding_vertical_mobile": 20,
+        "reference_block_radius": 16,
+        "reference_block_border_thickness": 0,
+        "reference_align": "center",
+        "reference_align_mobile": "center",
+        "autoplay": true,
+        "autoplay_delay": 5,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 16,
+        "title_size_mobile": 16,
+        "title_height": 130,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 14,
+        "text_size_mobile": 13,
+        "text_height": 150,
+        "text_mt": 6,
+        "text_mt_mobile": 6,
+        "dots_size": 10,
+        "dots_size_mobile": 10,
+        "dots_show_desktop": false,
+        "dots_show_mobile": false,
+        "title_color": "#121212",
+        "text_color": "#121212",
+        "reference_block_bg_color": "#ffffff",
+        "reference_block_border_color": "#121212",
+        "dots_color": "#121212",
+        "image_overlay_color": "#121212",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 800,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": false
+      }
+    },
+    "update_ss_hero_26_rbWYNT": {
+      "type": "update-ss-hero-26",
+      "blocks": {
+        "heading_dxecfB": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "heading": "<p><strong>Celebrate Mum with her smoothest hair yet.</strong></p>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 48,
+            "heading_size_mobile": 26,
+            "heading_height": 100,
+            "heading_mt": 6,
+            "heading_mt_mobile": 6,
+            "heading_color": "#000000"
+          }
+        },
+        "text_4HwtFy": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get professional grade results with our advanced, science backed formulas - trusted by top stylists.</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 13,
+            "text_size_mobile": 16,
+            "text_height": 110,
+            "text_mt": 14,
+            "text_mt_mobile": 10,
+            "text_color": "#000000"
+          }
+        },
+        "button_X8xXU9": {
+          "type": "button",
+          "settings": {
+            "button": "Shop Now",
+            "button_url": "shopify://collections/all",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 14,
+            "button_size_mobile": 14,
+            "button_height": 100,
+            "button_padding_vertical": 20,
+            "button_padding_vertical_mobile": 16,
+            "button_padding_horizontal": 90,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 16,
+            "button_border_thickness": 1,
+            "button_mt": 20,
+            "button_mt_mobile": 24,
+            "button_style": "non_outline",
+            "button_color": "#ffffff",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#121212",
+            "button_bg_hover_color": "#121212",
+            "button_border_color": "#121212",
+            "button_border_hover_color": "#121212"
+          }
+        },
+        "reference_DETp76": {
+          "type": "reference",
+          "settings": {
+            "title": "Not Registered? Apply Now",
+            "text": "Express approvals",
+            "url": "https://form.typeform.com/to/YpWaSnxL"
+          }
+        },
+        "reference_ai3LDT": {
+          "type": "reference",
+          "disabled": true,
+          "settings": {
+            "title": "Store message",
+            "text": "Add important information here",
+            "url": "shopify://blogs/news"
+          }
+        }
+      },
+      "block_order": [
+        "heading_dxecfB",
+        "text_4HwtFy",
+        "button_X8xXU9",
+        "reference_DETp76",
+        "reference_ai3LDT"
+      ],
+      "custom_css": [
+        "@media (min-width: 989px) {* {display: none; }}"
+      ],
+      "name": "Update SS - Hero#26",
+      "settings": {
+        "black_friday_mode": false,
+        "black_friday_overlay_color": "rgba(0,0,0,0)",
+        "black_friday_overlay_opacity": 1,
+        "left_dot_image": "shopify://shop_images/Group_12.png",
+        "right_dot_image": "shopify://shop_images/Group_1.png",
+        "badge_text": "",
+        "badge_bg_color": "#000000",
+        "badge_text_color": "#ffffff",
+        "sale_live_outline": false,
+        "sale_live_font": "work_sans_n4",
+        "sale_live_stroke_width": 2,
+        "sale_live_stroke_color": "#ffffff",
+        "image_section_height": 500,
+        "content_section_bg": "rgba(0,0,0,0)",
+        "main_width": 50,
+        "content_align": "left",
+        "content_align_mobile": "center",
+        "layout_bg_type": "image",
+        "bg_image": "shopify://shop_images/IMG_9881.jpg",
+        "bg_video": "shopify://files/videos/KeratinRevolution_ModelTransformation.mp4",
+        "bg_video_url": "",
+        "early_access_title": "",
+        "early_access_subheading": "",
+        "count_down_top_padding": 36,
+        "count_down_bottom_padding": 36,
+        "moblie_count_down_top_padding": 36,
+        "moblie_count_down_bottom_padding": 5,
+        "enable_countdown_timer": false,
+        "countdown_heading": "20% off all retail using code LOVE20",
+        "countdown_heading_color": "#ffffff",
+        "text_style": "body",
+        "countdown_date": "2026-02-14T11:59:59",
+        "countdown_timer_bg_color": "#ffffff",
+        "countdown_timer_text_color": "#000000",
+        "reference_block_width": 400,
+        "reference_block_padding_horizontal": 20,
+        "reference_block_padding_horizontal_mobile": 20,
+        "reference_block_padding_vertical": 20,
+        "reference_block_padding_vertical_mobile": 20,
+        "reference_block_radius": 16,
+        "reference_block_border_thickness": 0,
+        "reference_align": "left",
+        "reference_align_mobile": "left",
+        "autoplay": true,
+        "autoplay_delay": 5,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 16,
+        "title_size_mobile": 16,
+        "title_height": 130,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 14,
+        "text_size_mobile": 13,
+        "text_height": 150,
+        "text_mt": 6,
+        "text_mt_mobile": 6,
+        "dots_size": 10,
+        "dots_size_mobile": 10,
+        "dots_show_desktop": false,
+        "dots_show_mobile": true,
+        "title_color": "#ffffff",
+        "text_color": "#ffffff",
+        "reference_block_bg_color": "#121212",
+        "reference_block_border_color": "#121212",
+        "dots_color": "#121212",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": false
+      }
+    },
+    "featured_collection1": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "<strong>Meet Our Pro Salon Treatments</strong>",
+        "heading_size": "h1",
+        "description": "<p>Discover our range of keratin based treatments design to transform your clients hair.</p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "professional-treatments",
+        "products_to_show": 10,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "enable_desktop_slider": true,
+        "color_scheme": "scheme-1",
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 52
+      }
+    },
+    "update_featured_collection_J6jzQB": {
+      "type": "update-featured-collection",
+      "name": "Update Featured Collection",
+      "settings": {
+        "title": "<strong>Meet Our Pro Salon Treatments</strong>",
+        "heading_size": "h1",
+        "description": "<p>Discover our range of keratin based treatments design to transform your clients hair.</p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "professional-treatments",
+        "products_to_show": 10,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": false,
+        "view_all_style": "solid",
+        "color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "standard",
+        "new_badge_color": "#000000",
+        "best_seller_badge_color": "#cc0c39",
+        "add_to_cart_btn_bg_clr": "#000000",
+        "add_to_cart_btn_txt_clr": "#000000",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "video_reels_8thLmA": {
+      "type": "video-reels",
+      "blocks": {
+        "product_Xc4ymU": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Video 03-07-2025, 15 56 24.mov",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        },
+        "product_d3GKAE": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/KeratinRevolution_ModelTransformation.mp4",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        },
+        "product_ayUhyW": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/Video 27-06-2025, 17 21 03.mov",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        },
+        "product_AzBa74": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/4d3964ba00c7450588dfa3160d6ca80e.mov",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        },
+        "product_CBUTb6": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/video-output-F8136DD8-8717-4C08-A072-2DC759AF2FCD.mov",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        },
+        "product_caCrVc": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/video-output-BBFE80EB-570F-4705-8AF2-1D5EEC91FE88.mov",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        },
+        "product_wUBGng": {
+          "type": "product",
+          "settings": {
+            "video_hosted": "shopify://files/videos/video-output-77FAE1F6-5697-46DB-A247-AAA51FBAEE19.mov",
+            "featured_product": "copy-of-silk-coat-150ml-pro"
+          }
+        }
+      },
+      "block_order": [
+        "product_Xc4ymU",
+        "product_d3GKAE",
+        "product_ayUhyW",
+        "product_AzBa74",
+        "product_CBUTb6",
+        "product_caCrVc",
+        "product_wUBGng"
+      ],
+      "disabled": true,
+      "name": "Shoppable video reels",
+      "settings": {
+        "heading": "",
+        "quick-add-enabled": false,
+        "hide-brand-name": true,
+        "video_button": false,
+        "color-body-text": "rgba(0,0,0,0)",
+        "background_color": "rgba(0,0,0,0)",
+        "product_card_background": "#f5f5f5",
+        "margin-top": 36,
+        "margin-bottom": 60,
+        "mobile-margin-top": 24,
+        "mobile-margin-bottom": 24
+      }
+    },
+    "replo_results_aKe4en": {
+      "type": "replo-results",
+      "settings": {}
+    },
+    "countdown_xKd6cP": {
+      "type": "countdown",
+      "disabled": true,
+      "name": "Countdown",
+      "settings": {
+        "page_width_unable": false,
+        "inner_page_width_unable": true,
+        "border_radius": 0,
+        "enable_countdown_timer": true,
+        "viewing_text": "🔥 23 people viewing this deal now",
+        "countdown_date": "2025-12-01T23:59:59",
+        "background_color": "#000000",
+        "text_color": "#ffffff",
+        "font_size_desktop": 18,
+        "padding_top_desktop": 22,
+        "padding_bottom_desktop": 22,
+        "margin_top_desktop": 10,
+        "margin_bottom_desktop": 50,
+        "font_size_mobile": 12,
+        "padding_top_mobile": 12,
+        "padding_bottom_mobile": 12,
+        "margin_top_mobile": 20,
+        "margin_bottom_mobile": 20
+      }
+    },
+    "update_multicolumn_GVXDDM": {
+      "type": "update-multicolumn",
+      "blocks": {
+        "column_4pkqni": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_8974e8f9-181e-4794-92d0-7bf23ed74631.png",
+            "title": "<strong>Agnieszka Taperek </strong>",
+            "text": "<p>UK Educator and Owner of La Visage</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_DmgE3X": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_8bd7cd74-b993-4e66-9aa2-9cb08875bda0.png",
+            "title": "<strong>Angela De Leonardo</strong>",
+            "text": "<p>Owner of Leonard’s Hair & Maltese Hairdressers of the year</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_P8V9JG": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/kerry-ann.jpg",
+            "title": "<strong>Kerry-Ann Buckell</strong>",
+            "text": "<p>UK Celebrity Hairstylist & Owner of KB the hair studio</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_TMQtHP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_a46f5dcb-9069-4a9c-b7e3-35a4e38c6639.png",
+            "title": "<strong>Caroline Woodward</strong>",
+            "text": "<p>Owner of Award Winning Salon House of Finesse</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_WDzMb7": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "title": "<strong>Kaylie Babajan</strong>",
+            "text": "<p>Smoothed Hair Salon, California USA</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_jyaJrA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/5.png",
+            "title": "<strong>Kerrie Northcutt</strong>",
+            "text": "<p>Owner of Home Therapy for Hair</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_rHwEFP": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/6.png",
+            "title": "<strong>Samantha Holland</strong>",
+            "text": "<p>Owner of Multi-Award winning Salon Keratin One</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_4pkqni",
+        "column_DmgE3X",
+        "column_P8V9JG",
+        "column_TMQtHP",
+        "column_WDzMb7",
+        "column_jyaJrA",
+        "column_rHwEFP"
+      ],
+      "name": "Update Multicolumn",
+      "settings": {
+        "title": "<strong>Meet Our Brand Ambassadors</strong>",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 5,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Learn More about our Ambassadors",
+        "button_link": "shopify://pages/meet-the-ambassadors",
+        "color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_G4FtrC": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_XVLnnh": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1_8974e8f9-181e-4794-92d0-7bf23ed74631.png",
+            "title": "<strong>Agnieszka Taperek </strong>",
+            "text": "<p>UK Educator and Owner of La Visage</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_jmDj4t": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/2_8bd7cd74-b993-4e66-9aa2-9cb08875bda0.png",
+            "title": "<strong>Angela De Leonardo</strong>",
+            "text": "<p>Owner of Leonard’s Hair & Maltese Hairdressers of the year</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_dwCwRf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/3_a46f5dcb-9069-4a9c-b7e3-35a4e38c6639.png",
+            "title": "<strong>Caroline Woodward</strong>",
+            "text": "<p>Owner of Award Winning Salon House of Finesse</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_pXExGg": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/4.png",
+            "title": "<strong>Kaylie Babajan</strong>",
+            "text": "<p>Smoothed Hair Salon, California USA</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Epje66": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/5.png",
+            "title": "<strong>Kerrie Northcutt</strong>",
+            "text": "<p>Owner of Home Therapy for Hair</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_JH3gxA": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/6.png",
+            "title": "<strong>Samantha Holland</strong>",
+            "text": "<p>Owner of Multi-Award winning Salon Keratin One</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_XVLnnh",
+        "column_jmDj4t",
+        "column_dwCwRf",
+        "column_pXExGg",
+        "column_Epje66",
+        "column_JH3gxA"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "<strong>Meet Our Brand Ambassadors</strong>",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "square",
+        "columns_desktop": 6,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Learn More about our Ambassadors",
+        "button_link": "shopify://pages/meet-the-ambassadors",
+        "color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "columns_mobile": "1",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_GMmzyG": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xPH7i7": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Keratin Revolution Brand Ambassador</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "caption_e4faPt": {
+          "type": "caption",
+          "disabled": true,
+          "settings": {
+            "caption": "Owner of Keratin One, the UK's first Keratin only hair salon.",
+            "text_style": "subtitle",
+            "text_size": "small"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xPH7i7",
+        "caption_e4faPt"
+      ],
+      "disabled": true,
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_kVXe4z": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_9BhELz": {
+          "type": "heading",
+          "settings": {
+            "heading": "Kerry-Ann Buckell",
+            "heading_size": "h1"
+          }
+        },
+        "text_yXfE4U": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Kerry-Ann, founder of KB Hair Extensions, is an award-winning celebrity hairdresser and one of the UK’s leading extension specialists, known for her luxurious, natural-looking transformations and warm, client-first approach. With over a decade of expertise, she has built a reputation for exceptional standards across micro-rings, tapes, wefts and bespoke blends.</p><p>As a Keratin Revolution Ambassador, Kerry champions the brand’s performance-led portfolio — from the industry-leading Keratin Smoothing Treatment to the iconic Silk Coat and the science-driven FORMULA.FIVE Molecular Repair. Her partnership reflects a shared commitment to healthier, stronger, smoother hair and elevating professional results across every client touchpoint.</p><p><strong>Luxury results, trusted expertise — Kerry sets the standard.</strong></p>",
+            "text_style": "body"
+          }
+        },
+        "button_8aGwNp": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Find Out More",
+            "button_link": "https://www.keratinrevolution.co.uk/pages/membership-b2b",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9BhELz",
+        "text_yXfE4U",
+        "button_8aGwNp"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/kerry-ann.jpg",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-9e5ca69b-f37b-415b-a16d-2dfa14ac1e5d",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_EBNRFw": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_RhEWVL": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Meet TikTok Sensation Sam</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "caption_LjHmhV": {
+          "type": "caption",
+          "settings": {
+            "caption": "Owner of Keratin One, the UK's first Keratin only hair salon.",
+            "text_style": "subtitle",
+            "text_size": "small"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RhEWVL",
+        "caption_LjHmhV"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 24,
+        "padding_bottom": 0
+      }
+    },
+    "update_image_with_text_k8FwAy": {
+      "type": "update-image-with-text",
+      "blocks": {
+        "heading_MdUXcn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Samantha Holland",
+            "heading_size": "h2"
+          }
+        },
+        "text_Kqg4yW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>\"Five years ago, I opened the UK’s first keratin-only salon! This was possible because, like my team and me, our clients have experienced firsthand the magic of Keratin Revolution’s products and their long-lasting results. </p><p>Saying that Keratin Revolution has changed my life would be an understatement. I can’t thank them enough—not just for supplying the best products on the market, but for their kindness, support, and friendship over the years.”</p>",
+            "text_style": "body",
+            "text_padding_top": 36,
+            "text_moblie_padding_top": 0
+          }
+        },
+        "caption_TFHrM6": {
+          "type": "caption",
+          "disabled": true,
+          "settings": {
+            "caption": "Samantha holland",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "button_3f3zNe": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_MdUXcn",
+        "text_Kqg4yW",
+        "caption_TFHrM6",
+        "button_3f3zNe"
+      ],
+      "name": "Update Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/6.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "margin_left_right": 0
+      }
+    },
+    "image_with_text_dtHRLk": {
+      "type": "image-with-text",
+      "blocks": {
+        "text_QL3zaA": {
+          "type": "text",
+          "settings": {
+            "text": "<p>\"Five years ago, I opened the UK’s first keratin-only salon! This was possible because, like my team and me, our clients have experienced firsthand the magic of Keratin Revolution’s products and their long-lasting results. </p><p>Saying that Keratin Revolution has changed my life would be an understatement. I can’t thank them enough—not just for supplying the best products on the market, but for their kindness, support, and friendship over the years.”</p>",
+            "text_style": "body"
+          }
+        },
+        "caption_AHD8Lp": {
+          "type": "caption",
+          "settings": {
+            "caption": "Samantha holland",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        }
+      },
+      "block_order": [
+        "text_QL3zaA",
+        "caption_AHD8Lp"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/6.png",
+        "height": "adapt",
+        "desktop_image_width": "small",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "color_scheme": "scheme-da40d864-72bc-449a-ade4-c6f6911ec9d5",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_liquid_WVtQ9k": {
+      "type": "custom-liquid",
+      "settings": {
+        "custom_liquid": "<!-- Elfsight TikTok Feed | Untitled TikTok Feed -->\n<script src=\"https://static.elfsight.com/platform/platform.js\" async></script>\n<div class=\"elfsight-app-15fea4ae-e0c8-4e73-aea4-eb7cfd484e04\" data-elfsight-app-lazy></div>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "update_ss_hero_26_4BbeCC": {
+      "type": "update-ss-hero-26",
+      "blocks": {
+        "heading_djAzbE": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p><strong>Silk Coat</strong></p>",
+            "heading_custom": false,
+            "heading_font": "josefin_sans_n4",
+            "heading_size": 48,
+            "heading_size_mobile": 32,
+            "heading_height": 130,
+            "heading_mt": 6,
+            "heading_mt_mobile": 6,
+            "heading_color": "#ffffff"
+          }
+        },
+        "text_jmmjqt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Your Salon's New Retail Superstar.</p>",
+            "text_custom": false,
+            "text_font": "josefin_sans_n4",
+            "text_size": 13,
+            "text_size_mobile": 14,
+            "text_height": 100,
+            "text_mt": 14,
+            "text_mt_mobile": 10,
+            "text_color": "#ffffff"
+          }
+        },
+        "button_QnD9bw": {
+          "type": "button",
+          "settings": {
+            "button": "SHOP NOW",
+            "button_url": "shopify://pages/open-a-pro-account",
+            "button_custom": false,
+            "button_font": "josefin_sans_n4",
+            "button_size": 14,
+            "button_size_mobile": 14,
+            "button_height": 100,
+            "button_padding_vertical": 20,
+            "button_padding_vertical_mobile": 16,
+            "button_padding_horizontal": 90,
+            "button_padding_horizontal_mobile": 24,
+            "button_radius": 16,
+            "button_border_thickness": 1,
+            "button_mt": 20,
+            "button_mt_mobile": 24,
+            "button_style": "non_outline",
+            "button_color": "#121212",
+            "button_hover_color": "#ffffff",
+            "button_bg_color": "#ffffff",
+            "button_bg_hover_color": "#121212",
+            "button_border_color": "#121212",
+            "button_border_hover_color": "#121212"
+          }
+        },
+        "reference_GWWBVn": {
+          "type": "reference",
+          "disabled": true,
+          "settings": {
+            "title": "Store message",
+            "text": "Add important information here",
+            "url": ""
+          }
+        },
+        "reference_QEpEJ9": {
+          "type": "reference",
+          "disabled": true,
+          "settings": {
+            "title": "Store message",
+            "text": "Add important information here",
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_djAzbE",
+        "text_jmmjqt",
+        "button_QnD9bw",
+        "reference_GWWBVn",
+        "reference_QEpEJ9"
+      ],
+      "name": "Update SS - Hero#26",
+      "settings": {
+        "black_friday_mode": true,
+        "black_friday_overlay_color": "#000000",
+        "black_friday_overlay_opacity": 1,
+        "left_dot_image": "shopify://shop_images/Group_12.png",
+        "right_dot_image": "shopify://shop_images/Group_1.png",
+        "badge_text": "",
+        "badge_bg_color": "#000000",
+        "badge_text_color": "#ffffff",
+        "sale_live_outline": true,
+        "sale_live_font": "work_sans_n4",
+        "sale_live_stroke_width": 2,
+        "sale_live_stroke_color": "#ffffff",
+        "image_section_height": 400,
+        "content_section_bg": "#000000",
+        "main_width": 50,
+        "content_align": "left",
+        "content_align_mobile": "center",
+        "layout_bg_type": "image",
+        "bg_image": "shopify://shop_images/KR_SilkCoat_banner2-01_1.webp",
+        "bg_video_url": "",
+        "early_access_title": "",
+        "early_access_subheading": "",
+        "count_down_top_padding": 36,
+        "count_down_bottom_padding": 36,
+        "moblie_count_down_top_padding": 36,
+        "moblie_count_down_bottom_padding": 5,
+        "enable_countdown_timer": false,
+        "countdown_heading": "Sale End In",
+        "countdown_heading_color": "#ffffff",
+        "text_style": "body",
+        "countdown_date": "2025-11-19T23:59:59",
+        "countdown_timer_bg_color": "#ffffff",
+        "countdown_timer_text_color": "#000000",
+        "reference_block_width": 400,
+        "reference_block_padding_horizontal": 20,
+        "reference_block_padding_horizontal_mobile": 20,
+        "reference_block_padding_vertical": 20,
+        "reference_block_padding_vertical_mobile": 20,
+        "reference_block_radius": 16,
+        "reference_block_border_thickness": 0,
+        "reference_align": "left",
+        "reference_align_mobile": "left",
+        "autoplay": true,
+        "autoplay_delay": 5,
+        "title_custom": false,
+        "title_font": "josefin_sans_n4",
+        "title_size": 16,
+        "title_size_mobile": 16,
+        "title_height": 130,
+        "text_custom": false,
+        "text_font": "josefin_sans_n4",
+        "text_size": 14,
+        "text_size_mobile": 13,
+        "text_height": 150,
+        "text_mt": 6,
+        "text_mt_mobile": 6,
+        "dots_size": 10,
+        "dots_size_mobile": 10,
+        "dots_show_desktop": false,
+        "dots_show_mobile": true,
+        "title_color": "#121212",
+        "text_color": "#121212",
+        "reference_block_bg_color": "#ffffff",
+        "reference_block_border_color": "#121212",
+        "dots_color": "#121212",
+        "background_color": "#ffffff",
+        "background_gradient": "",
+        "border_color": "#121212",
+        "margin_top": 0,
+        "margin_bottom": 0,
+        "margin_horizontal": 0,
+        "margin_horizontal_mobile": 0,
+        "padding_top": 36,
+        "padding_bottom": 88,
+        "padding_horizontal": 5,
+        "padding_horizontal_mobile": 1.5,
+        "full_width": true,
+        "content_width": 1200,
+        "border_thickness": 0,
+        "section_radius": 0,
+        "lazy": false
+      }
+    },
+    "image_banner_fp8bK7": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_Cgdfq9": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Silk Coat</strong>",
+            "heading_size": "h0"
+          }
+        },
+        "text_nQKHCN": {
+          "type": "text",
+          "settings": {
+            "text": "Your Salon's New Retail Superstar.",
+            "text_style": "body"
+          }
+        },
+        "buttons_wFVzT9": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop Now",
+            "button_link_1": "shopify://products/copy-of-silk-coat-150ml-pro",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_Cgdfq9",
+        "text_nQKHCN",
+        "buttons_wFVzT9"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/KR_SilkCoat_banner2-01_1.webp",
+        "image_overlay_opacity": 40,
+        "image_height": "medium",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-4",
+        "background_color_moblie": "",
+        "text_color_moblie": "",
+        "button_bg_color": "",
+        "button_txt_color": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "update_image_with_text_jWtkQL": {
+      "type": "update-image-with-text",
+      "blocks": {
+        "heading_gPkhCG": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Join a Community of 3000+ salons</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "text_XyzQcx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’ve cultivated an incredible reputation through our community driven product range. </p><p>We work with all of our professionals giving them product insights, training and an  opportunity to network with likeminded founders.</p>",
+            "text_style": "body",
+            "text_padding_top": 36,
+            "text_moblie_padding_top": 0
+          }
+        },
+        "button_PN9zD9": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start Your Journey",
+            "button_link": "shopify://pages/about",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_gPkhCG",
+        "text_XyzQcx",
+        "button_PN9zD9"
+      ],
+      "name": "Update Image With Text",
+      "settings": {
+        "image": "shopify://shop_images/0b9fbcb9-acce-4a3c-bdcd-58c6137d3782.jpg",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-9e5ca69b-f37b-415b-a16d-2dfa14ac1e5d",
+        "color_scheme": "scheme-9e5ca69b-f37b-415b-a16d-2dfa14ac1e5d",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "margin_left_right": 16
+      }
+    },
+    "image_with_text_HnYQ7n": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_pwxRcn": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Join a Community of 3000+ salons</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "text_r7Vtg7": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We’ve cultivated an incredible reputation through our community driven product range. </p><p>We work with all of our professionals giving them product insights, training and an  opportunity to network with likeminded founders.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_yz3t7R": {
+          "type": "button",
+          "settings": {
+            "button_label": "Start Your Journey",
+            "button_link": "shopify://pages/about",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_pwxRcn",
+        "text_r7Vtg7",
+        "button_yz3t7R"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/0b9fbcb9-acce-4a3c-bdcd-58c6137d3782.jpg",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn2": {
+      "type": "multicolumn",
+      "blocks": {
+        "column11": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/keratin_revolution_Icons_Optimal_pH_Balance.png",
+            "title": "",
+            "text": "<p>Innovative formulations for pro results</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column12": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/keratin_revolution_Icons_Hydrolized_Keratin_Treatment_1be3dc4f-11e9-4627-99df-6397e9302ccb.png",
+            "title": "",
+            "text": "<p>3000+ salons world wide</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column13": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/keratin_revolution_Icons_Long-lasting_Results.png",
+            "title": "",
+            "text": "<p>Next day shipping available</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column14": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/keratin_revolution_Icons_Luminous_Shine.png",
+            "title": "",
+            "text": "<p>Dedicated support</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column11",
+        "column12",
+        "column13",
+        "column14"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "",
+        "heading_size": "h2",
+        "image_width": "third",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 48
+      }
+    },
+    "featured_collection_H4wLH8": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "title": "Enhance Client Results",
+        "heading_size": "h1",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "retail-products",
+        "products_to_show": 6,
+        "columns_desktop": 5,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": true,
+        "color_scheme": "",
+        "image_ratio": "portrait",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "bulk",
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_banner_qzhdzg": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_3fWX66": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Elevate your expertise with our in-person training courses</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "text_7U6A6c": {
+          "type": "text",
+          "settings": {
+            "text": "Fast-track your success via our leading in-person education programme and become fully certified in our treatments",
+            "text_style": "body"
+          }
+        },
+        "buttons_wGVBPe": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Find Out More",
+            "button_link_1": "shopify://pages/education",
+            "button_style_secondary_1": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_3fWX66",
+        "text_7U6A6c",
+        "buttons_wGVBPe"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/KR_Culture_01.webp",
+        "image_overlay_opacity": 50,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": false,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "background_color_moblie": "#ffffff",
+        "text_color_moblie": "#000000",
+        "button_bg_color": "#000000",
+        "button_txt_color": "#ffffff",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "image_with_text_AzLekh": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_CNM8Um": {
+          "type": "heading",
+          "settings": {
+            "heading": "Market Leading Education",
+            "heading_size": "h1"
+          }
+        },
+        "text_AyTxFL": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Fast-track your success via our leading in-person education programme and become fully certified in our treatments</p>",
+            "text_style": "body"
+          }
+        },
+        "button_hw7Wny": {
+          "type": "button",
+          "settings": {
+            "button_label": "Find Out More",
+            "button_link": "https://www.keratinrevolution.co.uk/pages/membership-b2b",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_CNM8Um",
+        "text_AyTxFL",
+        "button_hw7Wny"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/KR_Culture_01.webp",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "collapsible_content_9zGpcr": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_CXQTdR": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_tGEz8b": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_HjwGtY": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        },
+        "collapsible_row_bcPhxP": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "Collapsible row",
+            "icon": "check_mark",
+            "row_content": "",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_CXQTdR",
+        "collapsible_row_tGEz8b",
+        "collapsible_row_HjwGtY",
+        "collapsible_row_bcPhxP"
+      ],
+      "disabled": true,
+      "settings": {
+        "caption": "",
+        "heading": "Frequently Asked Questions",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "",
+        "container_color_scheme": "",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "ss_hero_26_HxDJEa",
+    "ss_hero_26_yzqciD",
+    "update_ss_hero_26_rbWYNT",
+    "featured_collection1",
+    "update_featured_collection_J6jzQB",
+    "video_reels_8thLmA",
+    "replo_results_aKe4en",
+    "countdown_xKd6cP",
+    "update_multicolumn_GVXDDM",
+    "multicolumn_G4FtrC",
+    "rich_text_GMmzyG",
+    "image_with_text_kVXe4z",
+    "rich_text_EBNRFw",
+    "update_image_with_text_k8FwAy",
+    "image_with_text_dtHRLk",
+    "custom_liquid_WVtQ9k",
+    "update_ss_hero_26_4BbeCC",
+    "image_banner_fp8bK7",
+    "update_image_with_text_jWtkQL",
+    "image_with_text_HnYQ7n",
+    "multicolumn2",
+    "featured_collection_H4wLH8",
+    "image_banner_qzhdzg",
+    "image_with_text_AzLekh",
+    "collapsible_content_9zGpcr"
+  ]
+}

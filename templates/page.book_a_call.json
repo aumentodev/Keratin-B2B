@@ -1,0 +1,67 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "rich_text_Gd7kWE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_rPtqex": {
+          "type": "heading",
+          "settings": {
+            "heading": "We'll be in touch very soon!",
+            "heading_size": "h1"
+          }
+        },
+        "text_e3hKPr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Explore more of our resources and what it's like to partner with Keratin Revolution whilst you wait!</p>"
+          }
+        },
+        "button_L8AQCh": {
+          "type": "button",
+          "settings": {
+            "button_label": "Partnering with Keratin Revolution",
+            "button_link": "shopify://pages/start-your-journey",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_rPtqex",
+        "text_e3hKPr",
+        "button_L8AQCh"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_Gd7kWE"
+  ]
+}

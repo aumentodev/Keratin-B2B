@@ -1,0 +1,62 @@
+.main_updated_multi_column.multicolumn.background-primary .multicolumn-card{
+    background: rgb(var(--color-background));
+    box-shadow: none;
+    border: none;
+}
+.section-updated-multicolumn.multicolumn .title {
+    margin: 0;
+    font-size: 24px;
+    text-align: center;
+}
+.main_updated_multi_column.multicolumn .button{
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0;
+    font-family: 'roc-grotesk'; 
+    line-height:normal;   
+}
+.main_updated_multi_column .multicolumn-card__info {
+    padding: 0;
+}
+ .main_updated_multi_column.multicolumn .button{
+    margin-top:0;
+}
+
+@media screen and (max-width: 1450px) {
+    .main_updated_multi_column.multicolumn.background-primary .multicolumn-card{
+        padding:0;
+    }
+}
+@media screen and (max-width: 1024px) {
+    .image-with-text__content .image-with-text__text + .button{
+        font-size:14px;
+    }
+}
+@media screen and (max-width: 749px) {
+    .main_updated_multi_column.multicolumn.background-primary .multicolumn-card{
+        padding:0;
+    }
+    .main_updated_multi_column.multicolumn .title-wrapper-with-link {
+        margin-bottom: 8px;
+    }
+    .main_updated_multi_column .brand-ambassador-card__info h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .brand-ambassador-card .media--square{
+        aspect-ratio: 1 / 1;
+        min-height: 295px;
+    }
+    .main_updated_multi_column .brand-ambassador-card__info .rte {
+        font-size: 14px;
+        color: #000;
+        margin-bottom: 15px;
+    }
+    .main_updated_multi_column.multicolumn .button {
+        margin-top: 1.5rem;
+        font-size: 14px;
+        margin: 0 16px;
+        padding: 0px 16px;
+    }
+}

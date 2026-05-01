@@ -1,0 +1,498 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_arAida": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hHjEbY": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Meet The Ambassadors</strong>",
+            "heading_size": "h1"
+          }
+        },
+        "button_CBLyHA": {
+          "type": "button",
+          "settings": {
+            "button_label": "Become an Ambassador",
+            "button_link": "shopify://pages/become-an-ambassador",
+            "button_style_secondary": false,
+            "button_label_2": "",
+            "button_link_2": "",
+            "button_style_secondary_2": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_hHjEbY",
+        "button_CBLyHA"
+      ],
+      "settings": {
+        "desktop_content_position": "left",
+        "content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 32
+      }
+    },
+    "image_with_text_6U4K9D": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_FRmWXx": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Kerry-Ann Buckell</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_dyphCX": {
+          "type": "caption",
+          "settings": {
+            "caption": "UK Celebrity Hairstylist & Owner of KB the hair studio",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_itxN3V": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Kerry Ann Buckell is an award-winning hair professional and the newest Brand Ambassador for Keratin Revolution. As the proud owner of KB The Hair Studio, she has established a respected reputation for exceptional service, innovative techniques, and a personalised approach to client care.</p><p>Celebrated for her artistry, Kerry has earned the prestigious title of Hair Extensionist of the Year, showcasing her mastery and dedication to her craft. As a sought-after celebrity hairstylist, she is recognised for creating transformative looks with precision, creativity, and passion.</p><p>Kerry’s deep love for her work and her clients is at the heart of everything she does. Through her role with Keratin Revolution and the success of KB The Hair Studio, she continues to inspire, educate, and elevate standards within the hair industry—setting a benchmark for quality, professionalism, and innovation.</p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FRmWXx",
+        "caption_dyphCX",
+        "text_itxN3V"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/kerry-ann.jpg",
+        "height": "large",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_kGwNQi": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_QWY6qq": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Agnieszka Taperek</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_rjawCm": {
+          "type": "caption",
+          "settings": {
+            "caption": "UK Educator and Owner of La Visage",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_fMMJ7w": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Agnieszka Taperek is the esteemed owner of La Visage Hair and Beauty, a salon renowned for its expertise in hair colouring, balayage, and comprehensive face and body treatments. With a fervent passion for education and product development, Agnieszka has been instrumental in elevating industry standards. As the Education Manager for Keratin Revolution in the UK, she dedicates herself to teaching and mentoring fellow professionals, sharing her extensive knowledge to foster growth and innovation within the hair and beauty sector. Her commitment to excellence ensures that both clients and peers benefit from the latest advancements and techniques in the industry.</p><p><br/></p>",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QWY6qq",
+        "caption_rjawCm",
+        "text_fMMJ7w"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/1_8974e8f9-181e-4794-92d0-7bf23ed74631.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_pPkdRt": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_UgE764": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Angela De Leonardo</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_x89mnQ": {
+          "type": "caption",
+          "settings": {
+            "caption": "Owner of Leonard’s Hair & Maltese Hairdressers of the year",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_RaMxWX": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Angela de Leonardo is a distinguished Maltese hairdresser with over 25 years of experience in the industry. Trained by renowned institutions such as Sassoon and L’Oréal, she has earned multiple accolades, including the prestigious Malta Hairdresser of the Year award twice. Angela has been an integral part of the Keratin Revolution family for over four years, collaborating closely with our brand to develop and refine our product offerings. Her expertise and dedication continue to inspire both clients and fellow professionals alike.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_qfeR68": {
+          "type": "button",
+          "settings": {
+            "button_label": "FOLLOW ON INSTAGRAM",
+            "button_link": "https://www.instagram.com/leonardshair?igsh=MW5xNmsxZW9lZmc1aQ==",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_UgE764",
+        "caption_x89mnQ",
+        "text_RaMxWX",
+        "button_qfeR68"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/2_8bd7cd74-b993-4e66-9aa2-9cb08875bda0.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_ibLK78": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_kchtfE": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Caroline Woodward</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_r6pcNe": {
+          "type": "caption",
+          "settings": {
+            "caption": "Owner of Award Winning Salon House of Finesse",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_98L4mf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Caroline Woodward is the owner and director of House of Finesse, an award-winning hair and beauty salon located in Altrincham, Cheshire. Established in 2014, House of Finesse has gained a reputation for delivering exceptional hair design and styling services. Under Caroline’s leadership, the salon has expanded its offerings to include advanced keratin treatments, with Caroline herself specializing in these transformative services. Her expertise and dedication have led her to become a proud brand ambassador for Keratin Revolution, reflecting her commitment to providing clients with top-quality hair care solutions. Beyond her salon endeavors, Caroline maintains an active presence on social media, sharing her passion for hair artistry and engaging with a broader audience.  </p>",
+            "text_style": "body"
+          }
+        },
+        "button_Kd7eUb": {
+          "type": "button",
+          "settings": {
+            "button_label": "FOLLOW ON INSTAGRAM",
+            "button_link": "https://www.instagram.com/keratinbycaroline?igsh=MWxueGdzczlma3VzZQ==",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_kchtfE",
+        "caption_r6pcNe",
+        "text_98L4mf",
+        "button_Kd7eUb"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/3_a46f5dcb-9069-4a9c-b7e3-35a4e38c6639.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_jYd6DQ": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_Pf6QFR": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Kaylie Babajan</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_z3U38F": {
+          "type": "caption",
+          "settings": {
+            "caption": "Smoothed Hair Salon, California USA",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_NTepAJ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Kaylie is the owner of SMOOTHED Salon, a premier luxury smoothing salon in San Diego. With a passion for enhancing natural beauty, she specializes in transformative smoothing treatments that refine hair while preserving its natural texture. As a dedicated Keratin Revolution brand ambassador, Kaylie brings expert knowledge and firsthand experience to her clients, ensuring they achieve sleek, frizz-free results without compromising their curls. Her salon is a go-to destination for those seeking high-performance smoothing solutions backed by science and innovation.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_CQD8PD": {
+          "type": "button",
+          "settings": {
+            "button_label": "FOLLOW ON INSTAGRAM",
+            "button_link": "https://www.instagram.com/smoothedsalon?igsh=eXN3Y3R1amN1bW0z",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_Pf6QFR",
+        "caption_z3U38F",
+        "text_NTepAJ",
+        "button_CQD8PD"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/4.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_YGB9DR": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_EAqXJW": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Kerrie Northcut</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_gydLD7": {
+          "type": "caption",
+          "settings": {
+            "caption": "Owner of Hair Therapy at Home",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_Na7XqM": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Kerrie Northcut is the founder of Hair Therapy At Home, a dedicated home salon in Norwich, Norfolk, offering clients a private and relaxing haircare experience. With 17 years of industry expertise, she specialises in keratin treatments that provide frizz-free, manageable, and healthy hair lasting up to four months. As a proud Brand Ambassador for Keratin Revolution, Kerrie is passionate about working with Afro-Caribbean and textured hair, empowering clients with styles they can easily maintain at home. Beyond her salon services, Kerrie maintains a strong social media presence, regularly sharing content that inspires both clients and fellow professionals. Her dedication to excellence and education has solidified her reputation as a trusted expert in the haircare community.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_nKXUGE": {
+          "type": "button",
+          "settings": {
+            "button_label": "FOLLOW ON INSTAGRAM",
+            "button_link": "https://www.instagram.com/hair_therapy_at_home?igsh=MW56anVyNHp5dmwybA==",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_EAqXJW",
+        "caption_gydLD7",
+        "text_Na7XqM",
+        "button_nKXUGE"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/5.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_py8XAG": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_g4rjMg": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Samantha Holland</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_b3RR8t": {
+          "type": "caption",
+          "settings": {
+            "caption": "Owner of Multi-Award winning Salon Keratin One",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_jBxDPF": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Samantha Holland is the owner of Keratin One, the UK’s first salon exclusively dedicated to keratin treatments. With over 13 years of experience in the hair industry, she has become a leading specialist in keratin treatments, earning the title of the UK’s No.1 Keratin Specialist in 2017.  </p><p>Beyond her salon expertise, Samantha has gained significant recognition on TikTok, where she shares her culinary creations and lifestyle content. Her engaging videos have amassed over 200,000 followers, making her a notable influencer in the beauty and lifestyle community.  </p><p>Through her work at Keratin One and her online presence, Samantha continues to inspire and educate both clients and fellow professionals in the hair and beauty industry.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_8pWPgA": {
+          "type": "button",
+          "settings": {
+            "button_label": "FOLLOW ON INSTAGRAM",
+            "button_link": "https://www.instagram.com/keratinoneuk?igsh=MWpqbmM5aTEwZXJqYw==",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_g4rjMg",
+        "caption_b3RR8t",
+        "text_jBxDPF",
+        "button_8pWPgA"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/6.png",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-3",
+        "color_scheme": "scheme-1",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "image_with_text_AtjAzD": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_fhbCrL": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Matthew Woods</strong>",
+            "heading_size": "h2"
+          }
+        },
+        "caption_TRjMB8": {
+          "type": "caption",
+          "settings": {
+            "caption": "Owner of MATTHEW JOHN HAIR",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "text_gQxana": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We're incredibly excited to welcome Matthew Woods as a Brand Ambassador for our brand.<br/>With 16 years in the hair industry, Matthew is a qualified educator whose career has taken him around the world. From working with Stefan in Austria as a company area manager, to earning international conference trips to Hawaii, Hong Kong, and Bali, his talent and dedication speak for themselves.<br/>Beyond hair, Matthew uses his platform to make a difference. He is passionate about raising autism awareness, has appeared on BBC television, and was recently invited to go live on BBC Breakfast to help educate and support greater understanding. Matthew loves meeting people from all walks of life and giving them their dream hair. A true people person, he thrives on making others feel confident and happy. When he's not working, he's a proud family man-married for four years with two children, spending his days off creating memories with them. We're so excited to have Matthew on board - watch this space for videos, interviews, and much more.</p>",
+            "text_style": "body"
+          }
+        },
+        "button_bmKQfT": {
+          "type": "button",
+          "settings": {
+            "button_label": "FOLLOW ON INSTAGRAM",
+            "button_link": "https://www.instagram.com/p/DT3J1FCiBpy/?igsh=MTYza3d0bGJnNWtlOQ==",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "heading_fhbCrL",
+        "caption_TRjMB8",
+        "text_gQxana",
+        "button_bmKQfT"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/matthew-woods.jpg",
+        "height": "medium",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rich_text_arAida",
+    "image_with_text_6U4K9D",
+    "image_with_text_kGwNQi",
+    "image_with_text_pPkdRt",
+    "image_with_text_ibLK78",
+    "image_with_text_jYd6DQ",
+    "image_with_text_YGB9DR",
+    "image_with_text_py8XAG",
+    "image_with_text_AtjAzD"
+  ]
+}

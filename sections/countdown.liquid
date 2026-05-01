@@ -1,0 +1,304 @@
+{% if section.settings.page_width_unable %}
+<div class="page-width">
+{% endif %}
+<div class="countdown-banner countdown-banner--{{ section.id }} ">
+ <div class="countdown-banner__inner {% if section.settings.inner_page_width_unable %} page-width {% endif %}">
+    <div class="left-text">{{ section.settings.viewing_text }}</div>
+    {% if section.settings.enable_countdown_timer %}
+      <div class="right-text">
+        Deal ends in:
+        <span class="hero-countdown-timer" data-countdown="{{ section.settings.countdown_date }}">
+          <strong class="days">00</strong>d :
+          <strong class="hours">00</strong>h :
+          <strong class="minutes">00</strong>m :
+          <strong class="seconds">00</strong>s
+        </span>
+      </div>
+    {% endif %}
+  </div>
+</div>
+{% if section.settings.page_width_unable %}
+</div>
+{% endif %}
+<style>
+.countdown-banner--{{ section.id }}.page-width{
+  margin-left:auto;
+  margin-right:auto;
+}
+.countdown-banner--{{ section.id }} {
+  --bg-color: {{ section.settings.background_color }};
+  --text-color: {{ section.settings.text_color }};
+  --font-desktop: {{ section.settings.font_size_desktop }}px;
+  --pt-desktop: {{ section.settings.padding_top_desktop }}px;
+  --pb-desktop: {{ section.settings.padding_bottom_desktop }}px;
+  --mt-desktop: {{ section.settings.margin_top_desktop }}px;
+  --mb-desktop: {{ section.settings.margin_bottom_desktop }}px;
+
+  --font-mobile: {{ section.settings.font_size_mobile }}px;
+  --pt-mobile: {{ section.settings.padding_top_mobile }}px;
+  --pb-mobile: {{ section.settings.padding_bottom_mobile }}px;
+  --mt-mobile: {{ section.settings.margin_top_mobile }}px;
+  --mb-mobile: {{ section.settings.margin_bottom_mobile }}px;
+
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-size: var(--font-desktop);
+  padding-top: var(--pt-desktop);
+  padding-bottom: var(--pb-desktop);
+  margin-top: var(--mt-desktop);
+  margin-bottom: var(--mb-desktop);
+  border-radius: {{ section.settings.border_radius }}px;
+  text-align: center;
+  width: 100%;
+}
+
+.countdown-banner--{{ section.id }} .countdown-banner__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 0 12px;
+  max-width: calc(100% - 12px);
+  width: 100%;
+}
+.countdown-banner--{{ section.id }} .countdown-banner__inner.page-width{
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+@media screen and (min-width: 750px) {
+    .countdown-banner--{{ section.id }} .countdown-banner__inner.page-width {
+        padding: 0 5rem;
+    }
+}
+.countdown-banner--{{ section.id }} .left-text,
+.countdown-banner--{{ section.id }} .right-text {
+  font-weight: 500;
+}
+
+.countdown-banner--{{ section.id }} .hero-countdown-timer strong {
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .countdown-banner--{{ section.id }} {
+    font-size: var(--font-mobile);
+    padding-top: var(--pt-mobile);
+    padding-bottom: var(--pb-mobile);
+    margin-top: var(--mt-mobile);
+    margin-bottom: var(--mb-mobile);
+  }
+  .countdown-banner--{{ section.id }} .countdown-banner__inner {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  function startCountdown(countdownElement, endTime) {
+    function updateCountdown() {
+      var now = new Date().getTime();
+      var timeLeft = Date.parse(endTime) - now;
+
+      if (isNaN(timeLeft) || timeLeft < 0) {
+        countdownElement.textContent = "Offer Ended";
+        clearInterval(interval);
+        return;
+      }
+
+      var days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+      var hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      var minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+      var seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+
+      countdownElement.querySelector(".days").textContent = days.toString().padStart(2, '0');
+      countdownElement.querySelector(".hours").textContent = hours.toString().padStart(2, '0');
+      countdownElement.querySelector(".minutes").textContent = minutes.toString().padStart(2, '0');
+      countdownElement.querySelector(".seconds").textContent = seconds.toString().padStart(2, '0');
+    }
+
+    updateCountdown();
+    var interval = setInterval(updateCountdown, 1000);
+  }
+
+  document.querySelectorAll(".hero-countdown-timer").forEach((timerElement) => {
+    var endTime = timerElement.getAttribute("data-countdown");
+    if (endTime) startCountdown(timerElement, endTime);
+  });
+});
+</script>
+{% schema %}
+{
+  "name": "Countdown",
+  "settings": [
+    {
+    "type": "checkbox",
+    "id": "page_width_unable",
+    "label": "Enable Page Width Container",
+    "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "inner_page_width_unable",
+      "label": "Enable Inner Page Width Container",
+      "default":true
+    },
+    {
+        "type": "range",
+        "id": "border_radius",
+        "min": 0,
+        "max": 30,
+        "step": 1,
+        "unit": "px",
+        "label": "Border Radius",
+        "default": 6
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_countdown_timer",
+      "label": "Enable Countdown Timer",
+      "default": true
+    },
+    {
+      "type": "text",
+      "id": "viewing_text",
+      "label": "Viewing Text",
+      "default": "🔥 23 people viewing this deal now"
+    },
+    {
+      "type": "text",
+      "id": "countdown_date",
+      "label": "Countdown End Date (YYYY-MM-DDTHH:MM:SS)",
+      "default": "2025-12-31T23:59:59"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#d41414"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#ffffff"
+    },
+    {
+      "type": "header",
+      "content": " Desktop Styling"
+    },
+    {
+      "type": "range",
+      "id": "font_size_desktop",
+      "min": 10,
+      "max": 30,
+      "step": 1,
+      "unit": "px",
+      "label": "Font Size (Desktop)",
+      "default": 14
+    },
+    {
+      "type": "range",
+      "id": "padding_top_desktop",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top (Desktop)",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_desktop",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom (Desktop)",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "margin_top_desktop",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "label": "Margin Top (Desktop)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_desktop",
+      "min": 0,
+      "max": 60,
+      "step": 1,
+      "unit": "px",
+      "label": "Margin Bottom (Desktop)",
+      "default": 0
+    },
+    {
+      "type": "header",
+      "content": "Mobile Styling"
+    },
+    {
+      "type": "range",
+      "id": "font_size_mobile",
+      "min": 10,
+      "max": 24,
+      "step": 1,
+      "unit": "px",
+      "label": "Font Size (Mobile)",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "padding_top_mobile",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Top (Mobile)",
+      "default": 6
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom_mobile",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "label": "Padding Bottom (Mobile)",
+      "default": 6
+    },
+    {
+      "type": "range",
+      "id": "margin_top_mobile",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "label": "Margin Top (Mobile)",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "margin_bottom_mobile",
+      "min": 0,
+      "max": 40,
+      "step": 1,
+      "unit": "px",
+      "label": "Margin Bottom (Mobile)",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Countdown"
+    }
+  ]
+}
+{% endschema %}

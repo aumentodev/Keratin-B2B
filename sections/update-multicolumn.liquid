@@ -1,0 +1,877 @@
+{{ 'section-multicolumn.css' | asset_url | stylesheet_tag }}
+{{ 'section-updated-multicolumn.css' | asset_url | stylesheet_tag }}
+
+<!-- Swiper CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+{%- style -%}
+  .section-{{ section.id }}-padding {
+    padding-top: {{ section.settings.padding_top | times: 0.75 | round: 0 }}px;
+    padding-bottom: {{ section.settings.padding_bottom | times: 0.75 | round: 0 }}px;
+  }
+
+  @media screen and (min-width: 750px) {
+    .section-{{ section.id }}-padding {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+
+  /* Override Swiper Default Styles */
+  .multi-section-{{ section.id }}-swiper.swiper {
+    position: relative;
+    padding: 16px;
+    width: 100%;
+    height: auto;
+  }
+  
+  .multi-section-{{ section.id }}-swiper .swiper-wrapper {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    z-index: 1 !important;
+    display: flex !important;
+    transition-property: transform !important;
+    box-sizing: border-box !important;
+    align-items: stretch !important;
+  }
+  
+  .multi-section-{{ section.id }}-swiper .swiper-slide {
+    height: auto !important;
+    display: flex !important;
+    background: #fff;
+    box-sizing: border-box !important;
+  }
+
+  /* Carousel Slider Styles - Centered with Scale Effect */
+  .multi-section-{{ section.id }}-swiper.carousel-slider {
+    /* overflow: visible; */
+  }
+  
+  .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide {
+    width: 30% !important;
+    box-sizing: border-box !important;
+    padding: 1rem;
+    display: flex !important;
+    justify-content: center;
+    align-items: stretch;
+    opacity: 0 !important;
+    height: auto !important;
+    flex-shrink: 0;
+  }
+  
+  .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide.swiper-slide-visible {
+    opacity: 1 !important;
+  }
+  
+  /* Item Content - Full Height Container */
+  .item-content {
+    position: relative !important;
+    width: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    min-height: 100% !important;
+    box-sizing: border-box !important;
+  }
+  
+  .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide-active .item-content::after {
+    opacity: 0 !important;
+  }
+  
+  .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide.swiper-slide-next .item-content::after {
+    opacity: 0.2 !important;
+  }
+  
+  .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide.swiper-slide-prev .item-content::after {
+    opacity: 0.2 !important;
+  }
+
+  /* Swiper Scrollbar Styles */
+  .multi-section-{{ section.id }}-swiper .swiper-scrollbar {
+    position: relative !important;
+    height: 4px !important;
+    background: rgba(0, 0, 0, 0.05) !important;
+    border-radius: 3px !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    margin-top: 20px !important;
+    z-index: 10 !important;
+  }
+
+  .multi-section-{{ section.id }}-swiper .swiper-scrollbar-drag {
+    background: #000 !important;
+    border-radius: 3px !important;
+    height: 100% !important;
+    cursor: grab !important;
+    display:block;
+  }
+
+  .multi-section-{{ section.id }}-swiper .swiper-scrollbar-drag:active {
+    cursor: grabbing !important;
+  }
+
+  /* Brand Ambassador Card - Full Height */
+  .brand-ambassador-card {
+    text-align: center;
+    padding: 20px;
+    height: 100% !important;
+    min-height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    position: relative !important;
+    z-index: 2 !important;
+    box-sizing: border-box !important;
+  }
+
+  .brand-ambassador-card__image-wrapper {
+    margin-bottom: 20px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    width: 100%;
+  }
+
+  .brand-ambassador-card__image {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+
+  .brand-ambassador-card__info {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+  }
+
+  .brand-ambassador-card__info h3 {
+    margin: 15px 0 10px;
+    font-size: 24px;
+    font-weight: bold;
+  }
+
+  .brand-ambassador-card__info .rte {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 15px;
+  }
+@media screen and (min-width: 899px) and (max-width:1080px) {
+    .brand-ambassador-card__info h3{
+        font-size:20px;
+    }
+    .brand-ambassador-card__info .rte{
+        font-size: 14px;
+        margin: 0 21px;
+    }
+}
+  /* Mobile Styles - Keep centered slider behavior */
+  @media screen and (max-width: 768px) {
+    .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide {
+      width: 88% !important;  
+      padding: 0 20px;
+      height: auto !important;
+      display: flex !important;
+      align-items: stretch !important;
+    }
+    .item-content {
+      height: 100% !important;
+      min-height: 100% !important;
+    }
+    .brand-ambassador-card {
+      padding: 15px;
+      height: 100% !important;
+      min-height: 100% !important;
+    }
+    .multi-section-{{ section.id }}-swiper .swiper-scrollbar {
+      height: 3px !important;
+      margin-top: 15px !important;
+    }
+  }
+
+  @media screen and (max-width: 750px) {
+    .multi-section-{{ section.id }}-swiper {
+      /* overflow: visible; */
+      padding: 0;
+      max-width: 85%;
+      margin: 0 auto;
+    }
+    
+    .multi-section-{{ section.id }}-swiper .swiper-wrapper {
+      align-items: stretch !important;
+      height: auto !important;
+    }
+    
+    .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide {
+      width: 88% !important;
+      padding: 0 20px;
+      height: auto !important;
+      display: flex !important;
+      align-items: stretch !important;
+    }
+    
+    .item-content {
+      width: 100% !important;
+      height: 100% !important;
+      min-height: 100% !important;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+    
+    .swiper-slide.swiper-slide-visible.swiper-slide-fully-visible.swiper-slide-active {
+      padding: 0;
+    }
+    
+    .brand-ambassador-card {
+      padding: 15px;
+      min-height: 100% !important;
+      height: 100% !important;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+    
+    .brand-ambassador-card__image-wrapper {
+      margin-bottom: 15px;
+    }
+    
+    .brand-ambassador-card__info {
+      flex-grow: 1;
+      display: flex !important;
+      flex-direction: column !important;
+    }
+    
+    .brand-ambassador-card__info h3 {
+      margin: 10px 0 8px;
+      font-size: 20px;
+    }
+    
+    .brand-ambassador-card__info .rte {
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    
+    .multi-section-{{ section.id }}-swiper .swiper-scrollbar {
+      width: 80% !important;
+      max-width: 300px !important;
+      height: 3px !important;
+      margin-top: 15px !important;
+      margin-left: auto !important;
+      margin-right: auto !important;
+    }
+  }
+
+  @media screen and (max-width: 500px) {
+    .multi-section-{{ section.id }}-swiper.carousel-slider .swiper-slide {
+      width: 88% !important;
+      min-width:295px;
+      opacity:1 !important;
+    }
+    .brand-ambassador-card {
+      padding: 12px;
+    }
+    .brand-ambassador-card__info h3 {
+      font-size: 18px;
+    }
+    .brand-ambassador-card__info .rte {
+      font-size: 13px;
+    }
+  }
+
+  /* Your Custom Styles */
+  .main_updated_multi_column.multicolumn.background-primary .multicolumn-card{
+    background: rgb(var(--color-background));
+    box-shadow: none;
+    border: none;
+  }
+  .section-updated-multicolumn.multicolumn .title {
+    margin: 0;
+    font-size: 24px;
+    text-align: center;
+  }
+  .main_updated_multi_column.multicolumn .button{
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0;
+    font-family: 'roc-grotesk';    
+  }
+  .main_updated_multi_column .multicolumn-card__info {
+    padding: 0;
+  }
+  .main_updated_multi_column.multicolumn .button{
+    margin-top:0;
+  }
+  @media screen and (max-width: 1450px) {
+    .main_updated_multi_column.multicolumn.background-primary .multicolumn-card{
+        padding:0;
+    }
+  }
+  @media screen and (max-width: 749px) {
+    .main_updated_multi_column.multicolumn.background-primary .multicolumn-card{
+        padding:0;
+    }
+    .main_updated_multi_column.multicolumn .title-wrapper-with-link {
+        margin-bottom: 8px;
+    }
+    .main_updated_multi_column .brand-ambassador-card__info h3 {
+        margin: 0;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    .brand-ambassador-card .media--square{
+        aspect-ratio: 1 / 1;
+        min-height: 295px;
+    }
+    .main_updated_multi_column .brand-ambassador-card__info .rte {
+        font-size: 14px;
+        color: #000;
+        margin-bottom: 15px;
+    }
+    .main_updated_multi_column.multicolumn .button {
+        margin-top: 1.5rem;
+        font-size: 14px;
+        margin: 0 16px;
+        padding: 0px 16px;
+    }
+  }
+{%- endstyle -%}
+
+<div class="main_updated_multi_column multicolumn color-{{ section.settings.color_scheme }} gradient{% unless section.settings.background_style == 'none' and settings.text_boxes_border_thickness > 0 or settings.text_boxes_shadow_opacity > 0 %} background-{{ section.settings.background_style }}{% endunless %}{% if section.settings.title == blank %} no-heading{% endif %}">
+  <div
+    class="page-width section-{{ section.id }}-padding isolate{% if settings.animations_reveal_on_scroll %} scroll-trigger animate--slide-in{% endif %}"
+    {% if settings.animations_reveal_on_scroll %}
+      data-cascade
+    {% endif %}
+  >
+    {%- unless section.settings.title == blank -%}
+      <div class="title-wrapper-with-link title-wrapper--self-padded-mobile title-wrapper--no-top-margin multicolumn__title">
+        <h2 class="title inline-richtext {{ section.settings.heading_size }}">
+          {{ section.settings.title }}
+        </h2>
+      </div>
+    {%- endunless -%}
+
+    <div class="swiper multi-section-{{ section.id }}-swiper carousel-slider">
+      <div class="swiper-wrapper">
+        {%- liquid
+          assign highest_ratio = 0
+          for block in section.blocks
+            if block.settings.image.aspect_ratio > highest_ratio
+              assign highest_ratio = block.settings.image.aspect_ratio
+            endif
+          endfor
+        -%}
+        {%- for block in section.blocks -%}
+          <div class="swiper-slide" {{ block.shopify_attributes }}>
+            <div class="item-content">
+              <div class="brand-ambassador-card multicolumn-card content-container">
+                {%- if block.settings.image != blank -%}
+                  <div class="brand-ambassador-card__image-wrapper">
+                    <div class="media media--transparent media--{{ section.settings.image_ratio }}">
+                      {%- liquid
+                        assign number_of_columns = section.settings.columns_desktop
+                        assign number_of_columns_mobile = section.settings.columns_mobile
+                        assign grid_space_desktop = number_of_columns | minus: 1 | times: settings.spacing_grid_horizontal | plus: 100 | append: 'px'
+                        assign grid_space_tablet = number_of_columns_mobile | minus: 1 | times: settings.spacing_grid_horizontal | plus: 100 | append: 'px'
+                        assign grid_space_mobile = number_of_columns_mobile | minus: 1 | times: settings.spacing_grid_horizontal | divided_by: 2 | plus: 30 | append: 'px'
+                        if section.settings.image_width == 'half'
+                          assign image_width = 0.5
+                        elsif section.settings.image_width == 'third'
+                          assign image_width = 0.33
+                        else
+                          assign image_width = 1
+                        endif
+                      -%}
+                      {% capture sizes %}
+                        (min-width: {{ settings.page_width }}px) calc(({{ settings.page_width }}px - {{ grid_space_desktop }}) * {{ image_width }} /  {{ number_of_columns }}),
+                        (min-width: 990px) calc((100vw - {{ grid_space_desktop }}) * {{ image_width }} / {{ number_of_columns }}),
+                        (min-width: 750px) calc((100vw - {{ grid_space_tablet }}) * {{ image_width }} / {{ number_of_columns_mobile }}),
+                        calc((100vw - {{ grid_space_mobile }}) * {{ image_width }} / {{ number_of_columns_mobile }})
+                      {% endcapture %}
+                      {{
+                        block.settings.image
+                        | image_url: width: 3200
+                        | image_tag:
+                          widths: '50, 75, 100, 150, 200, 300, 400, 500, 750, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 2750, 3000, 3200',
+                          sizes: sizes,
+                          class: 'brand-ambassador-card__image'
+                      }}
+                    </div>
+                  </div>
+                {%- endif -%}
+                <div class="brand-ambassador-card__info multicolumn-card__info">
+                  {%- if block.settings.title != blank -%}
+                    <h3 class="inline-richtext">{{ block.settings.title }}</h3>
+                  {%- endif -%}
+                  {%- if block.settings.text != blank -%}
+                    <div class="rte">{{ block.settings.text }}</div>
+                  {%- endif -%}
+                  {%- if block.settings.link_label != blank -%}
+                    <a
+                      class="link animate-arrow"
+                      {% if block.settings.link == blank %}
+                        role="link" aria-disabled="true"
+                      {% else %}
+                        href="{{ block.settings.link }}"
+                      {% endif %}
+                    >
+                      {{- block.settings.link_label | escape -}}
+                      <span class="svg-wrapper"
+                        ><span class="icon-wrap">&nbsp;{{ 'icon-arrow.svg' | inline_asset_content }}</span></span
+                      >
+                    </a>
+                  {%- endif -%}
+                </div>
+              </div>
+            </div>
+          </div>
+        {%- endfor -%}
+        {%- for block in section.blocks -%}
+          <div class="swiper-slide">
+            <div class="item-content">
+              <div class="brand-ambassador-card multicolumn-card content-container">
+                {%- if block.settings.image != blank -%}
+                  <div class="brand-ambassador-card__image-wrapper">
+                    <div class="media media--transparent media--{{ section.settings.image_ratio }}">
+                      {%- liquid
+                        assign number_of_columns = section.settings.columns_desktop
+                        assign number_of_columns_mobile = section.settings.columns_mobile
+                        assign grid_space_desktop = number_of_columns | minus: 1 | times: settings.spacing_grid_horizontal | plus: 100 | append: 'px'
+                        assign grid_space_tablet = number_of_columns_mobile | minus: 1 | times: settings.spacing_grid_horizontal | plus: 100 | append: 'px'
+                        assign grid_space_mobile = number_of_columns_mobile | minus: 1 | times: settings.spacing_grid_horizontal | divided_by: 2 | plus: 30 | append: 'px'
+                        if section.settings.image_width == 'half'
+                          assign image_width = 0.5
+                        elsif section.settings.image_width == 'third'
+                          assign image_width = 0.33
+                        else
+                          assign image_width = 1
+                        endif
+                      -%}
+                      {% capture sizes %}
+                        (min-width: {{ settings.page_width }}px) calc(({{ settings.page_width }}px - {{ grid_space_desktop }}) * {{ image_width }} /  {{ number_of_columns }}),
+                        (min-width: 990px) calc((100vw - {{ grid_space_desktop }}) * {{ image_width }} / {{ number_of_columns }}),
+                        (min-width: 750px) calc((100vw - {{ grid_space_tablet }}) * {{ image_width }} / {{ number_of_columns_mobile }}),
+                        calc((100vw - {{ grid_space_mobile }}) * {{ image_width }} / {{ number_of_columns_mobile }})
+                      {% endcapture %}
+                      {{
+                        block.settings.image
+                        | image_url: width: 3200
+                        | image_tag:
+                          widths: '50, 75, 100, 150, 200, 300, 400, 500, 750, 1000, 1250, 1500, 1750, 2000, 2250, 2500, 2750, 3000, 3200',
+                          sizes: sizes,
+                          class: 'brand-ambassador-card__image'
+                      }}
+                    </div>
+                  </div>
+                {%- endif -%}
+                <div class="brand-ambassador-card__info multicolumn-card__info">
+                  {%- if block.settings.title != blank -%}
+                    <h3 class="inline-richtext">{{ block.settings.title }}</h3>
+                  {%- endif -%}
+                  {%- if block.settings.text != blank -%}
+                    <div class="rte">{{ block.settings.text }}</div>
+                  {%- endif -%}
+                  {%- if block.settings.link_label != blank -%}
+                    <a
+                      class="link animate-arrow"
+                      {% if block.settings.link == blank %}
+                        role="link" aria-disabled="true"
+                      {% else %}
+                        href="{{ block.settings.link }}"
+                      {% endif %}
+                    >
+                      {{- block.settings.link_label | escape -}}
+                      <span class="svg-wrapper"
+                        ><span class="icon-wrap">&nbsp;{{ 'icon-arrow.svg' | inline_asset_content }}</span></span
+                      >
+                    </a>
+                  {%- endif -%}
+                </div>
+              </div>
+            </div>
+          </div>
+        {%- endfor -%}
+      </div>
+      
+      <!-- Swiper Scrollbar -->
+      <div class="swiper-scrollbar"></div>
+    </div>
+
+    <div class="center" style="margin-top: 30px;">
+      {%- if section.settings.button_label != blank -%}
+        <a
+          class="button button--primary"
+          {% if section.settings.button_link == blank %}
+            role="link" aria-disabled="true"
+          {% else %}
+            href="{{ section.settings.button_link }}"
+          {% endif %}
+        >
+          {{ section.settings.button_label | escape }}
+        </a>
+      {%- endif -%}
+    </div>
+  </div>
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/9.4.1/swiper-bundle.min.js" defer></script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const carouselSlider = document.querySelector('.multi-section-{{ section.id }}-swiper.carousel-slider');
+  if (!carouselSlider) return;
+
+  // Calculate real (non-duplicate) slides
+  const realSlidesCount = Math.floor(carouselSlider.querySelectorAll('.swiper-slide').length / 2);
+
+  // Start from the center to prevent white space on the left
+  const initialSlide = Math.floor(realSlidesCount / 2);
+
+  const swiper = new Swiper(carouselSlider, {
+    grabCursor: true,
+    watchSlidesProgress: true,
+    loop: true,
+    slidesPerView: "auto",
+    centeredSlides: true,
+    spaceBetween: 20,
+    initialSlide: initialSlide,
+    autoplay: false,
+    speed: 600,
+    scrollbar: {
+      el: carouselSlider.querySelector('.swiper-scrollbar'),
+      draggable: true,
+      hide: false,
+      snapOnRelease: true,
+    },
+    breakpoints: {
+      320: {
+        slidesPerView: "auto",
+        spaceBetween: 16,
+        centeredSlides: true,
+      },
+      500: {
+        slidesPerView: "auto",
+        spaceBetween: 16,
+        centeredSlides: true,
+      },
+      750: {
+        slidesPerView: "auto",
+        spaceBetween: 16,
+        centeredSlides: true,
+      },
+      992: {
+        slidesPerView: "auto",
+        spaceBetween: 20,
+        centeredSlides: true,
+      },
+      1200: {
+        slidesPerView: "auto",
+        spaceBetween: 20,
+        centeredSlides: true,
+      }
+    },
+    on: {
+      init: function (swiper) {
+        // Ensure proper centering on init
+        setTimeout(function () {
+          swiper.update();
+          swiper.slideTo(initialSlide, 0);
+        }, 150);
+      },
+      progress: function (swiper) {
+        swiper.slides.forEach((slide) => {
+          // Skip duplicate slides to avoid distortion
+          if (slide.classList.contains("swiper-slide-duplicate")) {
+            slide.style.transform = "";
+            slide.style.opacity = "0";
+            return;
+          }
+
+          const progress = slide.progress;
+          const absProgress = Math.abs(progress);
+          const scale = 1 - 0.15 * absProgress;
+          const zIndex = Math.max(1, swiper.slides.length - Math.abs(Math.round(progress)));
+          
+          // Adjust offset for mobile vs desktop
+          const offset = window.innerWidth <= 767 
+            ? progress * 100 + "px" 
+            : progress * 60 + "px";
+
+          slide.style.transform = `translateX(${offset}) scale(${scale})`;
+          slide.style.zIndex = zIndex;
+          slide.style.opacity = absProgress > 3 ? "0" : "1";
+        });
+      },
+      setTransition: function (swiper, duration) {
+        swiper.slides.forEach((slide) => {
+          slide.style.transitionDuration = `${duration}ms`;
+        });
+      },
+      slideChange: function (swiper) {
+        swiper.update();
+      },
+    },
+  });
+
+  // Reconfirm centering once fully initialized
+  setTimeout(function () {
+    swiper.update();
+    swiper.slideTo(initialSlide, 0);
+  }, 400);
+});
+</script>
+
+{% schema %}
+{
+  "name": "Update Multicolumn",
+  "class": "section",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer"]
+  },
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "title",
+      "default": "t:sections.multicolumn.settings.title.default",
+      "label": "t:sections.multicolumn.settings.title.label"
+    },
+    {
+      "type": "select",
+      "id": "heading_size",
+      "options": [
+        {
+          "value": "h2",
+          "label": "t:sections.all.heading_size.options__1.label"
+        },
+        {
+          "value": "h1",
+          "label": "t:sections.all.heading_size.options__2.label"
+        },
+        {
+          "value": "h0",
+          "label": "t:sections.all.heading_size.options__3.label"
+        },
+        {
+          "value": "hxl",
+          "label": "t:sections.all.heading_size.options__4.label"
+        },
+        {
+          "value": "hxxl",
+          "label": "t:sections.all.heading_size.options__5.label"
+        }
+      ],
+      "default": "h1",
+      "label": "t:sections.all.heading_size.label"
+    },
+    {
+      "type": "select",
+      "id": "image_width",
+      "options": [
+        {
+          "value": "third",
+          "label": "t:sections.multicolumn.settings.image_width.options__1.label"
+        },
+        {
+          "value": "half",
+          "label": "t:sections.multicolumn.settings.image_width.options__2.label"
+        },
+        {
+          "value": "full",
+          "label": "t:sections.multicolumn.settings.image_width.options__3.label"
+        }
+      ],
+      "default": "full",
+      "label": "t:sections.multicolumn.settings.image_width.label"
+    },
+    {
+      "type": "select",
+      "id": "image_ratio",
+      "options": [
+        {
+          "value": "adapt",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__1.label"
+        },
+        {
+          "value": "portrait",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__2.label"
+        },
+        {
+          "value": "square",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__3.label"
+        },
+        {
+          "value": "circle",
+          "label": "t:sections.multicolumn.settings.image_ratio.options__4.label"
+        }
+      ],
+      "default": "adapt",
+      "label": "t:sections.multicolumn.settings.image_ratio.label"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "default": 3,
+      "label": "t:sections.multicolumn.settings.columns_desktop.label"
+    },
+    {
+      "type": "select",
+      "id": "column_alignment",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.multicolumn.settings.column_alignment.options__1.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.multicolumn.settings.column_alignment.options__2.label"
+        }
+      ],
+      "default": "center",
+      "label": "t:sections.multicolumn.settings.column_alignment.label"
+    },
+    {
+      "type": "select",
+      "id": "background_style",
+      "options": [
+        {
+          "value": "none",
+          "label": "t:sections.multicolumn.settings.background_style.options__1.label"
+        },
+        {
+          "value": "primary",
+          "label": "t:sections.multicolumn.settings.background_style.options__2.label"
+        }
+      ],
+      "default": "primary",
+      "label": "t:sections.multicolumn.settings.background_style.label"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "default": "t:sections.multicolumn.settings.button_label.default",
+      "label": "t:sections.multicolumn.settings.button_label.label"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "t:sections.multicolumn.settings.button_link.label"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.colors.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.multicolumn.settings.header_mobile.content"
+    },
+    {
+      "type": "select",
+      "id": "columns_mobile",
+      "options": [
+        {
+          "value": "1",
+          "label": "t:sections.multicolumn.settings.columns_mobile.options__1.label"
+        },
+        {
+          "value": "2",
+          "label": "t:sections.multicolumn.settings.columns_mobile.options__2.label"
+        }
+      ],
+      "default": "1",
+      "label": "t:sections.multicolumn.settings.columns_mobile.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "swipe_on_mobile",
+      "default": false,
+      "label": "t:sections.multicolumn.settings.swipe_on_mobile.label"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.padding.section_padding_heading"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_top",
+      "default": 36
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "t:sections.all.padding.padding_bottom",
+      "default": 36
+    }
+  ],
+  "blocks": [
+    {
+      "type": "column",
+      "name": "t:sections.multicolumn.blocks.column.name",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "t:sections.multicolumn.blocks.column.settings.image.label"
+        },
+        {
+          "type": "inline_richtext",
+          "id": "title",
+          "default": "t:sections.multicolumn.blocks.column.settings.title.default",
+          "label": "t:sections.multicolumn.blocks.column.settings.title.label"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "default": "t:sections.multicolumn.blocks.column.settings.text.default",
+          "label": "t:sections.multicolumn.blocks.column.settings.text.label"
+        },
+        {
+          "type": "text",
+          "id": "link_label",
+          "label": "t:sections.multicolumn.blocks.column.settings.link_label.label"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.multicolumn.blocks.column.settings.link.label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Update Multicolumn",
+      "blocks": [
+        {
+          "type": "column"
+        },
+        {
+          "type": "column"
+        },
+        {
+          "type": "column"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,91 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.header.name",
+  "type": "header",
+  "sections": {
+    "announcement-bar": {
+      "type": "announcement-bar",
+      "blocks": {
+        "announcement_8cE6Qx": {
+          "type": "announcement",
+          "settings": {
+            "text": "Free Delivery over £100 • Best Sellers Running Low",
+            "link": "shopify://collections/all"
+          }
+        },
+        "announcement-bar-0": {
+          "type": "announcement",
+          "disabled": true,
+          "settings": {
+            "text": "Black Friday Sale - Don’t Miss Out on Our Biggest Offers!",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "announcement_8cE6Qx",
+        "announcement-bar-0"
+      ],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "show_line_separator": false,
+        "show_social": false,
+        "auto_rotate": true,
+        "change_slides_speed": 4,
+        "enable_country_selector": false,
+        "enable_language_selector": false
+      }
+    },
+    "header": {
+      "type": "header",
+      "blocks": {
+        "mm_image_block_PFQKwe": {
+          "type": "mm_image_block",
+          "settings": {
+            "mm_image": "shopify://shop_images/NANOINTENSEKeratinTreatment500ml_a5db5126-8794-4bb5-a7d2-e135180ed031.jpg",
+            "mm_image_link": "shopify://collections/professional-treatments"
+          }
+        },
+        "mm_image_block_j76p66": {
+          "type": "mm_image_block",
+          "settings": {
+            "mm_image": "shopify://shop_images/KR-KSC---London-17.Oct.21-_218-of-310.jpg",
+            "mm_image_link": "shopify://collections/retail-products"
+          }
+        }
+      },
+      "block_order": [
+        "mm_image_block_PFQKwe",
+        "mm_image_block_j76p66"
+      ],
+      "settings": {
+        "logo_position": "middle-left",
+        "menu": "new-navigation-updated-without-black-friday",
+        "menu_type_desktop": "mega",
+        "sticky_header_type": "reduce-logo-size",
+        "show_line_separator": true,
+        "color_scheme": "scheme-2",
+        "menu_color_scheme": "",
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "enable_customer_avatar": true,
+        "mobile_logo_position": "center",
+        "margin_bottom": 0,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    }
+  },
+  "order": [
+    "announcement-bar",
+    "header"
+  ]
+}

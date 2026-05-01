@@ -1,0 +1,66 @@
+{% comment %}
+  Renders share button.
+  Accepts:
+  - block: {Object} passes in the block information.
+  - share_link: {String} url to be added to the input the user will get/copy.
+
+  Usage:
+  {% render 'share-button',
+    block: block,
+    share_link: share_url
+  %}
+{% endcomment %}
+<script src="{{ 'share.js' | asset_url }}" defer="defer"></script>
+
+<share-button id="Share-{{ section.id }}" class="share-button quick-add-hidden" {{ block.shopify_attributes }}>
+  <button class="share-button__button hidden">
+    <span class="svg-wrapper">
+      {% comment %} {{ 'icon-share.svg' | inline_asset_content }} {% endcomment %}
+        <svg class="icon icon-share" width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <g clip-path="url(#clip0_120_1663)">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M8.29749 1.39038C8.17979 1.53569 8.11554 1.71701 8.11549 1.90401V3.40026L7.88012 3.41251C3.24874 3.69601 0.495117 6.62376 0.495117 12.25C0.495117 12.8433 1.30274 12.9658 1.50487 12.4548L1.53199 12.369C1.54774 12.3034 1.60199 12.1538 1.71574 11.949C1.94925 11.5381 2.25656 11.1739 2.62224 10.8745L2.77187 10.7538C3.89624 9.87876 5.58937 9.32051 7.97287 9.23301L8.11549 9.22863V11.0408C8.11542 11.1489 8.14876 11.2544 8.21093 11.3429C8.27311 11.4314 8.3611 11.4985 8.46287 11.5351L8.54249 11.557C8.62037 11.5719 8.81024 11.634 8.89249 11.6393L8.93187 11.641C9.09374 11.641 9.24687 11.5763 9.36062 11.4608L13.943 6.78388C14.0377 6.68718 14.0913 6.55766 14.0928 6.42234C14.0942 6.28703 14.0434 6.15637 13.9509 6.05763L9.52774 1.34488C9.45437 1.26655 9.36627 1.20344 9.26848 1.15919C9.1707 1.11494 9.06514 1.0904 8.95786 1.08699C8.85058 1.08358 8.74368 1.10135 8.64328 1.1393C8.54288 1.17725 8.45095 1.23462 8.37274 1.30813L8.29749 1.39038ZM9.16549 2.49376L12.8396 6.40851L9.16549 10.1588V8.69663C9.16549 8.55739 9.11018 8.42386 9.01172 8.3254C8.91327 8.22695 8.77973 8.17163 8.64049 8.17163C5.55174 8.17163 3.36687 8.87601 1.94674 10.0713L1.77524 10.22L1.67462 10.3136L1.70087 10.1369C2.32212 6.25626 4.76774 4.43976 8.64049 4.43976C8.77973 4.43976 8.91327 4.38445 9.01172 4.28599C9.11018 4.18753 9.16549 4.054 9.16549 3.91476V2.49376Z" fill="#111111"/>
+          </g>
+          <defs>
+          <clipPath id="clip0_120_1663">
+          <rect width="14" height="14" fill="white"/>
+          </clipPath>
+          </defs>
+        </svg>
+
+    </span>
+    {{ block.settings.share_label | escape }}
+  </button>
+  <details id="Details-{{ block.id }}-{{ section.id }}">
+    <summary class="share-button__button">
+      <span class="svg-wrapper">{{ 'icon-share.svg' | inline_asset_content }}</span>
+      {{ block.settings.share_label | escape }}
+    </summary>
+    <div class="share-button__fallback motion-reduce">
+      <div class="field">
+        <span id="ShareMessage-{{ section.id }}" class="share-button__message hidden" role="status"> </span>
+        <input
+          type="text"
+          class="field__input"
+          id="ShareUrl-{{ section.id }}"
+          value="{{ share_link }}"
+          placeholder="{{ 'general.share.share_url' | t }}"
+          onclick="this.select();"
+          readonly
+        >
+        <label class="field__label" for="ShareUrl-{{ section.id }}">{{ 'general.share.share_url' | t }}</label>
+      </div>
+      <button class="share-button__close hidden">
+        <span class="svg-wrapper">
+          {{- 'icon-close.svg' | inline_asset_content -}}
+        </span>
+        <span class="visually-hidden">{{ 'general.share.close' | t }}</span>
+      </button>
+      <button class="share-button__copy">
+        <span class="svg-wrapper">
+          {{- 'icon-copy.svg' | inline_asset_content -}}
+        </span>
+        <span class="visually-hidden">{{ 'general.share.copy_to_clipboard' | t }}</span>
+      </button>
+    </div>
+  </details>
+</share-button>
